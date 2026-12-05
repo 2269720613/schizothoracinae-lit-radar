@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:27:50Z",
+  "generated_at": "2026-12-05T15:18:54Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -10,6 +10,48 @@
         "Schizopygopsis"
       ],
       "papers": [
+        {
+          "id": "10.83278/iucn.uk.2026-2.rlts.t19450947a19848837",
+          "title": "Schizothorax zarudnyi",
+          "authors": [
+            "J. Freyhof"
+          ],
+          "journal": "",
+          "date": "2026-12-04",
+          "doi": "10.83278/iucn.uk.2026-2.rlts.t19450947a19848837",
+          "url": "https://openalex.org/W7242603472",
+          "abstract": "",
+          "track": "A",
+          "source": "OpenAlex",
+          "openalex_source_id": "",
+          "source_type": "",
+          "source_is_core": false,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
+        {
+          "id": "10.83278/iucn.uk.2026-2.rlts.t169619a19011833",
+          "title": "Schizothorax pelzami",
+          "authors": [
+            "J. Freyhof"
+          ],
+          "journal": "",
+          "date": "2026-12-04",
+          "doi": "10.83278/iucn.uk.2026-2.rlts.t169619a19011833",
+          "url": "https://openalex.org/W7242630280",
+          "abstract": "",
+          "track": "A",
+          "source": "OpenAlex",
+          "openalex_source_id": "",
+          "source_type": "",
+          "source_is_core": false,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
         {
           "title": "Investigating the role of fructose-1,6-bisphosphate aldolase in the saline-alkaline tolerance of Gymnocypris przewalskii",
           "authors": "Zi-Han Gao, Shu-Jin Wei, Yan-Rong Cui, Miao Yue, Yu-Jing Zhang et al.",
@@ -10308,6 +10350,28 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Phylogenetic relationships and species delimitation in the genus Thorichthys (Cichlidae: Heroini) based on mitochondrial, nuclear, and genomic data.",
+          "authors": "Ornelas-García CP, Garduño-Sánchez M, Pedraza-Lara CS, López-Fernández H, Valdez-Moreno M, Rodiles-Hernández R, González-Díaz AA.",
+          "journal": "",
+          "date": "2026-12-03",
+          "abstract": "The cichlid genus Thorichthys is a representative element of the ichthyofauna of Middle America that has been considered an early-diverging lineage within the clade Herichthyines. Nine species are currently recognized within the genus, but a comprehensive systematic review and species delimitation is lacking, limiting our understanding of their evolutionary history and current distribution. The present study included an exhaustive sampling throughout Mexico, Guatemala and Belize of all species in the genus. To reconstruct the phylogenetic history of the genus Thorichthys, we analyzed three different datasets (mt-Cytb, nuc-S7 and the concatenated dataset) and reanalyzed previously published ddRad-seq data, using both Maximum Likelihood and Bayesian methods. Additionally, we used Bayesian Phylogenetics and Phylogeography (BPP) for species delimitation and coalescent-based species-tree estimation with genomic data to test the current taxonomic hypothesis. Our study consistently recovered the two major subgroups that had been previously recognized based on morphological data (\"helleri\" and \"meeki\"), the \"helleri\" subgroup being the more species-rich. The most extensive dataset recovered eleven species lineages. Seven correspond to currently valid species (T. maculipinnis, T. callolepis, T. aureus, T. socolofi, T. panchovillai, T. helleri, and T. pasionis). An eighth corresponds to T. ellioti, currently recognized as a synonym of T. maculipinnis. The remaining three are an undescribed species from the Uxpanapa sub-basin in the Coatzacoalcos River (T. sp. nov.), a lineage T. cf. helleri, whose distribution reaches to the Champotón River, the type basin of T. champotonis (currently a junior synonym of T. helleri); and a single lineage including Thorichthys meeki and T. affinis; which were not reciprocally monophyletic. Thus, a further taxonomic review is needed within the genus, to specifically resolve these taxonomic differences. The phylogenetic reconstruction and the distribution range of lineages suggest that the Coatzacoalcos and Grijalva-Usumacinta basins played a central role in the diversification of Thorichthys.",
+          "url": "https://europepmc.org/article/MED/43131167",
+          "doi": "10.1371/journal.pone.0363700",
+          "pmid": "43131167",
+          "pmcid": "PMC13832969",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13832969?pdf=render",
+          "full_text_url": "https://doi.org/10.1371/journal.pone.0363700",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
           "tier": 0
         },
         {
@@ -42390,6 +42454,30 @@
           "tier": 0
         },
         {
+          "title": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres.",
+          "authors": "Dong S, Xing X, Cechova M, Loucks H, Vijayalingam S, Neilson A, Sentmanat M, Zhang L, Tufan T, Markovic C, Macias-Velasco JF, Seng C, Liu T, Dong Z, Miao B, Zhang W, Tomlinson C, Schmidt H, Shang R, Belter EA, Hu M, Li D, Fronick C, Fulton R, McNeill H, Shen M, Cui X, Stitziel NO, Miga KH, Wang T.",
+          "journal": "",
+          "date": "2026-12-03",
+          "abstract": "Centromeres are essential for faithful chromosome segregation yet remain among the least characterized regions of the human genome because of their repetitive sequence architecture. Here, we integrate fully phased telomere-to-telomere diploid assemblies from a three-generation pedigree with long-read epigenomic profiling of matched peripheral blood mononuclear cells, induced pluripotent stem cells (iPSCs), and differentiated cell types to generate allele-resolved maps of centromere organization across inheritance, reprogramming, and differentiation. We show that centromeric dip regions (CDRs) maintain stable positions but undergo extensive epigenetic remodeling. Reprogramming markedly attenuates CDR hypomethylation, whereas differentiation restores CDR methylation architecture together with chromatin accessibility, nucleosome organization, and CENP-A occupancy. Centromeric remodeling is largely insulated from the X chromosome epigenetic state, and de novo variants detected in iPSC genomes are enriched in centromeric satellite DNA but depleted from functional centromere cores. Together, our study establishes a haplotype-resolved framework for investigating human centromere epigenome dynamics.",
+          "url": "https://europepmc.org/article/MED/43139034",
+          "doi": "10.1016/j.cell.2026.11.010",
+          "pmid": "43139034",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934683/pdf/",
+          "full_text_url": "https://doi.org/10.1016/j.cell.2026.11.010",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "oa_status": "hybrid",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Whole-genome duplication drives reciprocal coevolution of rediploidization and 3D genome architecture",
           "authors": "Chen J, Wang J, Cryan E, Wang T, Chopra Y, Shanmugaraj N, Kenchanmane Raju SK, Gaut BS, Emerson J.",
           "journal": "",
@@ -42744,6 +42832,115 @@
           "source": "europepmc",
           "track": "C",
           "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "BTRR complex deficiency is a driver for genomic instability in Bloom syndrome.",
+          "authors": "Gönenç II, Wolff A, Busley AV, Wieland A, Tijhuis AE, Müller C, Wardenaar R, Argyriou L, Kaulfuß S, Räschle M, Spierings DCJ, Foijer F, Bastians H, Blackford AN, Yigit G, Zibat A, Cyganek L, Wollnik B.",
+          "journal": "",
+          "date": "2026-12-01",
+          "abstract": "Biallelic loss-of-function (LoF) variants in the BTRR complex members BLM, TOP3A, RMI1, and RMI2 cause Bloom syndrome (BSyn) characterized by increased genomic instability and cancer predisposition. Here, we report CRISPR/Cas9-based genome-edited isogenic induced pluripotent stem cell (iPSC) models with compound heterozygous LoF variants in BLM, TOP3A, and RMI1. All three BTRR-deficient iPSC lines showed chromosome segregation defects, increased sister chromatid exchanges, and impaired DNA single-strand template repair. Using single-cell whole-genome sequencing, we showed that BTRR complex deficiency causes increased genome copy number alterations (CNAs) and, therefore, is a driver for genomic instability. CNA load was further induced by applying replication stress; however BTRR<sup>KO</sup> iPSCs acquired fewer de novo CNA events compared to wild-type cells, suggesting a possible selection loss against cells with high levels of DNA damage. Importantly, stress-induced and non-stress-induced CNAs in single-cell genomes were not stochastically distributed throughout the genome, but instead enriched at fragile sites. This finding might offer an opportunity for the development of novel NGS-based approaches to measure rates of genomic instability in disease conditions.",
+          "url": "https://europepmc.org/article/MED/43120047",
+          "doi": "10.1038/s42003-026-11350-1",
+          "pmid": "43120047",
+          "pmcid": "PMC13824416",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13824416?pdf=render",
+          "full_text_url": "https://doi.org/10.1038/s42003-026-11350-1",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.1016/j.cell.2026.11.010",
+          "title": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres",
+          "authors": [
+            "Shihua Dong",
+            "Xiaoyun Xing",
+            "Monika Čechová",
+            "Hailey Loucks",
+            "Selvamani Vijayalingam",
+            "Amber Neilson",
+            "Monica F. Sentmanat",
+            "Ling Zhang",
+            "Turan Tufan",
+            "Christopher Markovic",
+            "Juan F. Macias-Velasco",
+            "Chanrung Seng",
+            "Tianjie Liu",
+            "Zheng Dong",
+            "Benpeng Miao",
+            "Wenjin Zhang",
+            "Chad Tomlinson",
+            "Heather K. Schmidt",
+            "Renjie Shang",
+            "Ting Wang",
+            "Ming Hu",
+            "Daofeng Li",
+            "Catrina C. Fronick",
+            "R J Fulton",
+            "Helen McNeill",
+            "Mengcheng Shen",
+            "Xiaoxia Cui",
+            "Nathan O. Stitziel",
+            "Karen H. Miga",
+            "Ting Wang"
+          ],
+          "journal": "Cell",
+          "date": "2026-12-01",
+          "doi": "10.1016/j.cell.2026.11.010",
+          "url": "https://openalex.org/W7129776315",
+          "abstract": "Centromeres are essential chromosome components yet remain poorly understood due to their highly repetitive sequence architecture. Using fully-phased telomere-to-telomere diploid assemblies from a three-generation pedigree integrated with long-read epigenomes from matched peripheral blood mononuclear cells, induced pluripotent stem cells, and neural progenitor cells, we generate allele-resolved single basepair resolution maps of centromere genetic and epigenetic dynamics across inheritance, reprogramming, and differentiation. We show that centromeric dip regions (CDRs), which define the functional core of centromeres, are positionally stable across generations and cell-fate transitions. In contrast, CDR epigenetic architecture is highly dynamic. Reprogramming markedly attenuates CDR hypomethylation, which is partially restored during differentiation in parallel with global hypomethylation of active alpha-satellite arrays and coordinated changes in nucleosome organization and protein occupancy. Centromeric remodeling is insulated from X-chromosome status, including Xa, Xi, and erosion. Finally, de novo mutations arising during reprogramming are enriched in centromeric regions but depleted within functional centromeric cores.",
+          "track": "C",
+          "source": "OpenAlex",
+          "openalex_source_id": "S110447773",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934683/pdf/",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 1
+        },
+        {
+          "id": "10.1016/j.revmed.2026.10.042",
+          "title": "Les anticorps anti-centromères dans la sclérodermie systémique ciblent CENP-B au niveau intranucléaire et induisent une instabilité chromosomique",
+          "authors": [
+            "Marie-Elise Martel",
+            "L. Jaquemond-Collet",
+            "A. Chepy",
+            "M. Mistretta",
+            "M. Secq",
+            "S. Vivier",
+            "A. Bongiovanni",
+            "S. Dubucquoi",
+            "D. Launay",
+            "M. Tardivel",
+            "V. Sobanski"
+          ],
+          "journal": "La Revue de Médecine Interne",
+          "date": "2026-12-01",
+          "doi": "10.1016/j.revmed.2026.10.042",
+          "url": "https://openalex.org/W7242581741",
+          "abstract": "",
+          "track": "C",
+          "source": "OpenAlex",
+          "openalex_source_id": "S86692366",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": false,
+          "oa_status": "closed",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -108330,39 +108527,39 @@
     }
   },
   "stats": {
-    "total_count": 4089,
-    "new_this_week": 62,
+    "total_count": 4096,
+    "new_this_week": 60,
     "weekly_trend": [
       {
         "week": "2026-W43",
-        "count": 50
+        "count": 55
       },
       {
         "week": "2026-W44",
-        "count": 61
+        "count": 55
       },
       {
         "week": "2026-W45",
-        "count": 40
+        "count": 46
       },
       {
         "week": "2026-W46",
-        "count": 36
+        "count": 39
       },
       {
         "week": "2026-W47",
-        "count": 34
+        "count": 29
       },
       {
         "week": "2026-W48",
-        "count": 55
+        "count": 54
       }
     ],
     "tier_counts": {
-      "1": 572,
+      "1": 573,
       "2": 0,
       "3": 0,
-      "0": 3517
+      "0": 3523
     }
   }
 }
