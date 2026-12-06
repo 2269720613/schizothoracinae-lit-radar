@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:18:54Z",
+  "generated_at": "2026-12-06T15:22:01Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -10351,6 +10351,47 @@
           "journal_citedness": null,
           "is_fish": false,
           "tier": 0
+        },
+        {
+          "id": "10.1093/molbev/msag293",
+          "title": "Phylogenomics reveals pervasive introgression in global hare species of the genus Lepus.",
+          "authors": [
+            "Lin C",
+            "Fu Y",
+            "Li H",
+            "Liao Z",
+            "Ma Y",
+            "Liu B",
+            "Diao Y",
+            "He F",
+            "Xu K",
+            "Cui L",
+            "Liu W",
+            "Duan Y",
+            "Liu W",
+            "Lin Y",
+            "Lu X",
+            "Hou Z",
+            "Li Q",
+            "Shan W",
+            "Li J",
+            "Ge D",
+            "Tian Y",
+            "Lan T",
+            "Bai S"
+          ],
+          "journal": "Molecular biology and evolution",
+          "date": "2026-12-06",
+          "doi": "10.1093/molbev/msag293",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43143106/",
+          "abstract": "",
+          "track": "B",
+          "source": "PubMed",
+          "openalex_source_id": "S57552105",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 1
         },
         {
           "title": "Phylogenetic relationships and species delimitation in the genus Thorichthys (Cichlidae: Heroini) based on mitochondrial, nuclear, and genomic data.",
@@ -42478,6 +42519,28 @@
           "tier": 0
         },
         {
+          "title": "Unlocking the non-canonical: how alternative nucleic acid structures drive biology.",
+          "authors": "Rana S, Lekhwar B, Khan S, Kaushik S, Kukreti S.",
+          "journal": "",
+          "date": "2026-12-03",
+          "abstract": "Non-canonical nucleic acid structures originate from alternative hydrogen bonding patterns that differ from the classical Watson-Crick base pairing, including reverse Watson-Crick, Hoogsteen, and reverse Hoogsteen base pairings. These structures represent a diverse conformational spectrum beyond the canonical B-form DNA double helix. This review systematically examines the structural features, formation dynamics, and stability determinants of non-Watson-Crick architectures, with emphasis on homoduplex DNA, DNA triplexes (including parallel and antiparallel topologies, H-DNA, and R-loops), G-quadruplexes (G4s), and i-motif structures. The formation and stability of these exotic structures are finely tuned by environmental factors, including pH, ionic strength, molecular crowding, loop composition, superhelical stress, and chemical modifications, often allowing them to exist <i>in vivo</i>. Accumulating evidence shows that these structures function as dynamic molecular switches in gene regulation, replication stalling, telomere maintenance, and chromatin organisation, while their dysregulation induces genomic instability linked to cancer, Friedreich's ataxia (FRDA), and neurological disorders, although the strength of evidence varies substantially among structural classes and biological contexts. Beyond their biological significance, they also have a potential role in therapeutics and DNA nanotechnology. These include antigene therapies, pH-responsive nanomaterials, and the use of nucleic acids as scaffolds in nanoscale engineering, which highlights their expanded role in genomic functionality and biomedical innovation. Herein, we discuss the diversity of non-Watson-Crick hydrogen-bonding-mediated structures, their biological relevance in genomic regulation, links to disease, and emerging applications.",
+          "url": "https://europepmc.org/article/MED/43135363",
+          "doi": "10.1039/d6ra09146f",
+          "pmid": "43135363",
+          "pmcid": "PMC13830938",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13830938?pdf=render",
+          "full_text_url": "https://doi.org/10.1039/d6ra09146f",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Whole-genome duplication drives reciprocal coevolution of rediploidization and 3D genome architecture",
           "authors": "Chen J, Wang J, Cryan E, Wang T, Chopra Y, Shanmugaraj N, Kenchanmane Raju SK, Gaut BS, Emerson J.",
           "journal": "",
@@ -42933,6 +42996,37 @@
           "date": "2026-12-01",
           "doi": "10.1016/j.revmed.2026.10.042",
           "url": "https://openalex.org/W7242581741",
+          "abstract": "",
+          "track": "C",
+          "source": "OpenAlex",
+          "openalex_source_id": "S86692366",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": false,
+          "oa_status": "closed",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.1016/j.revmed.2026.10.540",
+          "title": "Quand la sclérodermie touche la voix : à propos d’une atteinte laryngée rare",
+          "authors": [
+            "A. Abbassi",
+            "M. Guermazi",
+            "D. Zghal",
+            "Abir Derbel",
+            "M Ben Ayed",
+            "M. Mnejja",
+            "Ridha Ben Salah",
+            "I. Charffedine",
+            "Sameh Marzouk"
+          ],
+          "journal": "La Revue de Médecine Interne",
+          "date": "2026-12-01",
+          "doi": "10.1016/j.revmed.2026.10.540",
+          "url": "https://openalex.org/W7242577024",
           "abstract": "",
           "track": "C",
           "source": "OpenAlex",
@@ -101882,6 +101976,31 @@
           "tier": 0
         },
         {
+          "title": "Opportunities and Challenges in Translating Genomics into Population Health Impact: Lessons from Familial Hypercholesterolemia",
+          "authors": "Jeffery Osei, S. S. Kodukula, B. Otchere, Om Raval, W. Donaldy et al.",
+          "journal": "Public Health Genomics",
+          "date": "2026-07-21",
+          "abstract": "Abstract Background Familial hypercholesterolemia (FH) is a common, autosomal dominant genetic disorder characterized by lifelong elevations in low-density lipoprotein cholesterol and a markedly increased risk of premature atherosclerotic cardiovascular disease. Despite a well-defined genetic architecture, highly effective therapies, and strong evidence demonstrating the benefits of early identification and treatment, FH has historically remained underdiagnosed and undertreated worldwide. This persistent gap highlights broader challenges in translating genomic discovery into measurable population health impact. Summary In this review, we examine how initiatives led by the Centers for Disease Control and Prevention, the Family Heart Foundation, and other stakeholders have advanced awareness, case identification, surveillance, evidence-based care, and implementation of genomic medicine in cardiovascular disease prevention. Using the framework of the Essential Public Health Services – assessment, policy development, and assurance/implementation – we evaluate progress achieved, identify implementation barriers, and highlight opportunities and recommendations to strengthen the population-level impact of FH detection, treatment, and prevention efforts. Key Messages The FH experience provides valuable lessons for other genomic conditions, demonstrating that achieving public health benefit requires more than scientific discovery. Greater investment in implementation science, a continued focus on health equity, and sustained systems-level engagement will be essential to translate genomic knowledge into durable and scalable improvements in population health.",
+          "url": "https://www.semanticscholar.org/paper/4fa497f059be0daf2265313a8e093072ce9bf52a",
+          "doi": "10.1159/000553208",
+          "pmid": "42479637",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://karger.com/phg/article-pdf/doi/10.1159/000553208/4565410/000553208.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "E",
+          "cited_by_count": 1,
+          "tldr": "This review examines how initiatives led by the Centers for Disease Control and Prevention, the Family Heart Foundation, and other stakeholders have advanced awareness, case identification, surveillance, evidence-based care, and implementation of genomic medicine in cardiovascular disease prevention.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Characterization and preservation of germline stem cells in endangered beluga sturgeon (Huso huso) gonads: implications for conservation",
           "authors": "Hediyeh Fadakar, T. Mirzapour, Shirin Jamshidi, Tooraj Sohrabi",
           "journal": "Environmental Biology of Fishes",
@@ -105971,6 +106090,31 @@
           "tier": 0
         },
         {
+          "title": "Genomics-based assessment of the geographic origin of spongy moths (Lymantria dispar) intercepted during vessel inspections, using SpongySeq, an amplicon sequencing panel",
+          "authors": "S. Picq, Arnaud Capron, Julien Prunier, B. Boyle, Abdelmadjid Djoumad et al.",
+          "journal": "BMC Genomics",
+          "date": "2026-02-14",
+          "abstract": "Background Invasive alien species (IAS) are a major threat to native biodiversity, ecosystems services, economic stability and human well-being. The two spongy moths, Lymantria dispar asiatica and L. dispar japonica, native from Asia, are important defoliators of a wide variety of hardwood and coniferous trees, and the risk of their introduction into North America via sea transport is considered high by plant protection regulatory authorities. To prevent such introductions, a cost-effective approach consists in reducing the likelihood that IAS will enter the invasion pathway. This involves identifying the geographic origins of moths intercepted during vessel inspections in North American ports and implementing preventative measures in those foreign ports identified as the sources of moths. In the present work, we designed a genomic-based method for the accurate identification of the geographic origins of intercepted spongy moths. To this end, we developed an AmpliSeq panel, named SpongySeq, using genotyping-by-sequencing-derived SNP obtained from 1156 spongy moths collected at 61 sites in 25 countries. Results The 283 SNPs that make up the panel were selected based on their performance to accurately assign spongy moths to one of the 19 geographic groups identified here, through assignment analyses using three different models, i.e., a multivariate approach, discriminant analysis of principal components (DAPC), and two supervised learning methods named Support-Vector-Machine and Naïve Bayes. With the most performant model (DAPC), our SpongySeq panel displayed a high assignment accuracy varying between 82 and 97%, depending on the assignment threshold used. Using this assignment method, an assessment of the origins of 28 egg masses of Asian spongy moths intercepted in different US ports in 2019–20, indicated that the majority were from Japan (18). Conclusions This research demonstrates the feasibility to predict provenance and mitigate invasion of an important invasive species using a medium-size subset of selected genetic markers. Supplementary Information The online version contains supplementary material available at 10.1186/s12864-025-11978-z.",
+          "url": "https://www.semanticscholar.org/paper/f44b0f86f4ddee043b9563b5a4055de5db6661ee",
+          "doi": "10.1186/s12864-025-11978-z",
+          "pmid": "41691151",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12997923/pdf/12864_2025_Article_11978.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "E",
+          "cited_by_count": 1,
+          "tldr": "This research demonstrates the feasibility to predict provenance and mitigate invasion of an important invasive species using a medium-size subset of selected genetic markers.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Chloroplast genome sequencing of Poa pratensis and comparative chloroplast genomics analysis with other 29 grass species",
           "authors": "Zi-Shuo Wang, Yingzi Guo, Yu-Nuo Chen, Fei Gao, Ying Xue et al.",
           "journal": "Functional & Integrative Genomics",
@@ -108527,8 +108671,8 @@
     }
   },
   "stats": {
-    "total_count": 4096,
-    "new_this_week": 60,
+    "total_count": 4100,
+    "new_this_week": 62,
     "weekly_trend": [
       {
         "week": "2026-W43",
@@ -108540,26 +108684,26 @@
       },
       {
         "week": "2026-W45",
-        "count": 46
+        "count": 44
       },
       {
         "week": "2026-W46",
-        "count": 39
+        "count": 40
       },
       {
         "week": "2026-W47",
-        "count": 29
+        "count": 26
       },
       {
         "week": "2026-W48",
-        "count": 54
+        "count": 55
       }
     ],
     "tier_counts": {
-      "1": 573,
+      "1": 574,
       "2": 0,
       "3": 0,
-      "0": 3523
+      "0": 3526
     }
   }
 }
