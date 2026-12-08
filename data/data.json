@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:42:30Z",
+  "generated_at": "2026-12-08T17:48:24Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -10,6 +10,36 @@
         "Schizopygopsis"
       ],
       "papers": [
+        {
+          "id": "10.9734/jabb/2026/v29i124775",
+          "title": "Patterns of Fish Diversity in Freshwater Ecosystems: A Case Perspective from Ahansar Lake, Kashmir, India",
+          "authors": [
+            "Ishrat Salam",
+            "Tasaduq Hussain Shah",
+            "Farooz Ahmad Bhat",
+            "Bilal Ahmad Bhat",
+            "Adnan Abubakr",
+            "Oyas Ahmad Asimi",
+            "Talia Syed",
+            "Zaheer Abbass"
+          ],
+          "journal": "Journal of Advances in Biology & Biotechnology",
+          "date": "2026-12-07",
+          "doi": "10.9734/jabb/2026/v29i124775",
+          "url": "https://openalex.org/W7247731499",
+          "abstract": "Freshwater ecosystems harbour substantial biological diversity and provide essential ecosystem services; however, increasing anthropogenic pressures and eutrophication threaten their ecological integrity. The present investigation assessed the fish diversity of Ahansar Lake, Kashmir, from December 2021 to November 2022. Fish samples were collected from four sampling sites representing different levels of macrophyte coverage and anthropogenic influence. Samples were obtained using traditional fishing gear and subsequently identified using standard taxonomic keys. Seven fish species were recorded, namely Cyprinus carpio, Ctenopharyngodon idella, Carassius carassius, Schizopyge niger, Schizothorax esocinus, Schizothorax curvifrons and Pethia conchonius. Common carp was represented by two varieties, communis and specularis. The recorded fish assemblage comprised both introduced and native species, with carp species exhibiting comparatively greater representation than native snow trout. The continued occurrence of native snow trout underscores the ecological and conservation importance of the lake. Differences between the present inventory and previously reported species inventories highlight the need for regular monitoring of fish assemblages. However, these differences should be interpreted cautiously, considering variation in sampling methods and species detectability. The findings provide baseline information for assessing fish diversity and developing appropriate conservation strategies. Regular ecological monitoring, habitat protection, regulation of anthropogenic activities and control of sewage discharge are important for maintaining the ecological integrity of Ahansar Lake and conserving native freshwater fish diversity.",
+          "track": "A",
+          "source": "OpenAlex",
+          "openalex_source_id": "S2764613355",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": true,
+          "oa_status": "gold",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
         {
           "id": "10.1038/s41598-026-80065-4",
           "title": "Integrated multi-tissue analysis reveals coordinated HPGL axis regulation of reproduction in Schizopygopsis younghusbandi under elevated temperature stress",
@@ -75,6 +105,28 @@
           "openalex_source_id": "",
           "source_type": "",
           "source_is_core": false,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
+        {
+          "title": "Plant Community Assembly Based on Functional Leaf Traits of an Alpine Meadow Along the Elevational Gradient in the Source Region of Three-River.",
+          "authors": "Lingling S, Zongjie L, Zizhen L, Jie J, Zexi C.",
+          "journal": "",
+          "date": "2026-12-02",
+          "abstract": "A total of 89 plots were surveyed along an altitudinal gradient in the Source Region of Three‑River, and leaves of 59 dominant plant species were collected. Sixteen leaf functional trait indicators were measured. Based on analyses of phylogenetic and functional trait structure, we test hypotheses regarding community assembly patterns across elevational gradients. Phylogenetic signal analysis showed that all leaf traits exhibited weaker phylogenetic signal than expected under Brownian motion evolution (<i>K</i> < 1). Only the leaf shape coefficient (SC) showed statistically significant phylogenetic signal (<i>K</i> = 0.321, <i>p</i> = 0.013), consistent with a limited role of phylogenetic conservatism. Phylogenetic community structure showed a qualitative clustered-overdispersed-clustered tendency along elevation. Only the 3800 m band departed significantly from the null model, while a statistically validated breakpoint at ~3800 m (piecewise regression, <i>p</i> < 0.05) supported the overall transition. Mid‑elevation communities were most consistent with habitat filtering as the dominant assembly signal, while low‑elevation communities showed stronger signatures of biotic interactions, and high‑elevation communities were consistent with strong habitat filtering under extreme abiotic stress. Functional trait structure varied by trait category: nutrient‑related traits shifted from overdispersion to clustering with increasing elevation, while growth‑related traits showed the opposite trend. Meanwhile, functional trait structure patterns are consistent with a gradient shift in the relative strength of deterministic assembly signals across the elevational gradient.",
+          "url": "https://europepmc.org/article/MED/43135343",
+          "doi": "10.1002/ece3.74854",
+          "pmid": "43135343",
+          "pmcid": "PMC13830928",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13830928?pdf=render",
+          "full_text_url": "https://doi.org/10.1002/ece3.74854",
+          "source": "europepmc",
+          "track": "A",
+          "cited_by_count": 0,
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": true,
@@ -10427,6 +10479,50 @@
           "oa_status": "hybrid",
           "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nph.71705",
           "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.1007/s42995-026-00432-y",
+          "title": "Current status of oyster genetics and breeding: progress, challenges and perspectives",
+          "authors": [
+            "Yitian Bai",
+            "Ben Yang",
+            "Yuanxin Liang",
+            "Kunyin Jiang",
+            "Qiong Yang",
+            "Chenyang Yue",
+            "Biyang Hu",
+            "Xianchao Bai",
+            "Qian Li",
+            "Ziqiang Han",
+            "Chengxun Xu",
+            "Shaojun Du",
+            "Kanmani Chandra Rajan",
+            "Weijun Wang",
+            "Jianmin Yang",
+            "Li Li",
+            "Yuehuan Zhang",
+            "Lingfeng Kong",
+            "Hong Yu",
+            "Shikai Liu",
+            "Ximing Guo",
+            "Qi Li"
+          ],
+          "journal": "Marine Life Science & Technology",
+          "date": "2026-12-07",
+          "doi": "10.1007/s42995-026-00432-y",
+          "url": "https://openalex.org/W7247809105",
+          "abstract": "",
+          "track": "B",
+          "source": "OpenAlex",
+          "openalex_source_id": "S4210210781",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": false,
+          "oa_status": "closed",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -25569,7 +25665,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S196734849"
         },
         {
           "title": "Phylogenomic blind spots: the limits of UCE and BUSCO loci in the presence of gene flow",
@@ -26792,7 +26889,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S4306534208"
         },
         {
           "title": "Novel insights into retrogene evolution and cold adaptation in the alpine plant Crucihimalaya himalaica (Brassicaceae)",
@@ -27787,7 +27885,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S4210174294"
         },
         {
           "id": "10.1007/s00122-026-05220-x",
@@ -29671,7 +29770,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 1
+          "tier": 1,
+          "openalex_source_id": "S96989847"
         },
         {
           "id": "10.1111/pbi.70560",
@@ -30092,7 +30192,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S10195028"
         },
         {
           "title": "CRISPR-Cas12a–based lateral flow detection of white spot syndrome virus: a dual-target approach for detection of early and latent infection",
@@ -30116,7 +30217,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S206734468"
         },
         {
           "id": "10.1093/molbev/msaf327",
@@ -30709,7 +30811,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S191717031"
         },
         {
           "id": "10.1186/s12870-025-07944-2",
@@ -43765,6 +43868,58 @@
           "abstract": "",
           "track": "C",
           "source": "PubMed",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.1016/j.molcel.2026.11.015",
+          "title": "Cell enlargement drives chromosomal instability and drug resistance in cells that evade therapy-induced senescence.",
+          "authors": [
+            "Pareri AU",
+            "Allan LA",
+            "Corno A",
+            "Koot D",
+            "Losito M",
+            "Foijer F",
+            "Saurin AT"
+          ],
+          "journal": "Molecular cell",
+          "date": "2026-12-07",
+          "doi": "10.1016/j.molcel.2026.11.015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148575/",
+          "abstract": "",
+          "track": "C",
+          "source": "PubMed",
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2025/07/03/2025.07.01.662622.full.pdf",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Paeonia giga-genome evolution and functional diversification of ARF5-FAD2 module in seed polyunsaturated fatty acid biosynthesis.",
+          "authors": "Li Y, Wang J, Wang X, Wang K, Wang X, Li L, Gai S, Yuan Y, Mei X, Wu S, Kong F, Zhu T, Wang C, Wang X, Guo L, Shu Q.",
+          "journal": "",
+          "date": "2026-12-07",
+          "abstract": "Tree peony, belonging to the Paeonia genus, is an emerging woody oil crop known for its seeds rich in polyunsaturated fatty acids (PUFAs). Genomic research has advanced slowly in Paeonia plants due to their large genome sizes and high heterozygosity resulting from repeated hybridization. Despite the release of genomes for two wild tree peonies, high-quality genomic resources for cultivated tree peonies remain scarce, yet they are critical to understanding the evolution of PUFA biosynthesis and regulation. Here, we assemble and annotate a 14.3 Gb chromosome-level genome for P. suffruticosa 'Luoyang Hong' whose centromeres are predominantly composed of Tekay retrotransposons. Phylogenomics resolves tree peony evolutionary history and reveals genomic signatures of environmental adaptation in P. suffruticosa. Comparative genomics of three Paeonia species (P. suffruticosa, P. ludlowii, and P. ostii), coupled with multi-omics analysis and functional experiments, uncovers subfunctionalization of FAD2 (ω-6 fatty acid desaturase 2), conferring diversity in PUFA accumulation, where FAD2-1 evolved stronger catalytic activity, while an ARF5 (auxin response factor 5)-mediated auxin-responsive module differentially regulates FAD2-1 transcription among the three Paeonia species. Collectively, these genomic resources and mechanistic insights facilitate understanding tree peony genome evolution and breeding cultivars with seed oils of higher quality, and serve as the reference for woody oil plant improvement.",
+          "url": "https://europepmc.org/article/MED/43146486",
+          "doi": "10.1111/jipb.70451",
+          "pmid": "43146486",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jipb.70451",
+          "full_text_url": "https://doi.org/10.1111/jipb.70451",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "oa_status": "hybrid",
+          "oa_pdf_source": "publisher",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -91386,6 +91541,31 @@
           "tier": 0
         },
         {
+          "title": "Knowledge and Interest in Nutritional Genomics among Clinical Dietitians in Kuwait: A Cross-Sectional Study",
+          "authors": "M. Abdullah, Fatemah Osama Al-Muaili, E. Shishtar, P. Eck, M. Vohl et al.",
+          "journal": "Lifestyle Genomics",
+          "date": "2026-09-24",
+          "abstract": "Abstract Introduction The evolution of nutritional genomics informs promising opportunities to improve the efficacy of personalized dietary protocols through the interplay between genetics and nutrition. As the primary healthcare providers of nutrition services, dietetic practitioners can play a critical role in translating genomic knowledge into clinical practice for optimized health and quality of life. The objective of this study was to assess the knowledge and interest in nutritional genomics among clinical dietitians in Kuwait. Methods A total of 319 dietitians practicing in public and private hospitals completed an online survey using a validated, structured questionnaire. Data were processed using chi-square tests, ANOVA, and regression modeling. Results The majority of study participants were females and had a diploma or BSc degree in nutrition. Overall, 87% of dietitians showed low-to-moderate knowledge in nutritional genomics, with an entire cohort mean knowledge score of 5.2 ± 1.9 out of a possible 10. Notably, dietitians with higher baseline knowledge levels in nutritional genomics also expressed a significantly greater interest in the field (p < 0.05). Furthermore, while 82.1% of dietitians perceived personalized nutrition as highly important and 55.2% agreed that nutritional genomics could improve clinical outcomes of the dietetic profession, 79.6% either remained neutral or indicated a lack of adequate knowledge to successfully integrate the science into everyday practice. Concurrently, 39.8% showed high interest in advanced training programs. Conclusion These findings invite action toward establishing institutional policies and specialized educational programs to enhance nutritional genomics literacy and integration into dietetic practice in Kuwait.",
+          "url": "https://www.semanticscholar.org/paper/59ad35d6ebf2a1fcbaea660fc6266558efca835b",
+          "doi": "10.1159/lfg/adlag003",
+          "pmid": "43111259",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://karger.com/lfg/article-pdf/doi/10.1159/lfg/adlag003/4587374/000554388.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "D",
+          "cited_by_count": 0,
+          "tldr": "These findings invite action toward establishing institutional policies and specialized educational programs to enhance nutritional genomics literacy and integration into dietetic practice in Kuwait.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "id": "10.1111/jpg.70144",
           "title": "Stratigraphic Intelligence for Hydrocarbon Discovery: Integrating Basin Architecture, Correlation Uncertainty and Predictive Petroleum Systems in Frontier Basins",
           "authors": [
@@ -91458,6 +91638,31 @@
           "cited_by_count": 0,
           "tldr": "",
           "oa_status": "hybrid",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Population genomics unravel structural variation of venom-encoding genes across the desert viper genus Cerastes",
+          "authors": "Gabriel Mochales-Riaño, A. Talavera, Bernat Burriel-Carranza, J. Els, M. Shobrak et al.",
+          "journal": "BMC Genomics",
+          "date": "2026-09-17",
+          "abstract": "Understanding the molecular mechanisms underlying phenotypic differentiation is central to evolutionary biology. Yet most traits are shaped by complex, polygenic architectures, making links between genomic change and phenotype difficult to resolve. Venom provides an advantageous model for genotype–phenotype research because it is produced in a specialized secretory tissue, governed by a modular regulatory system, and largely composed of proteins from a limited set of recurrent toxin gene families. In parallel, genomics enables reconstruction of species evolutionary histories and detection of structural variation within and between species. Here we used whole genome sequencing data from 27 individuals to investigate the evolutionary history of the three species of the desert viper genus Cerastes (C. cerastes, C. gasperettii and C. vipera), a group of arid-adapted Palearctic snakes. Whole genome produced broadly concordant inferences of population structure, phylogenomic relationships, and introgression, with previous studies based on genome-wide datasets, although whole genomes provided finer resolution. Conservation genomic analyses further revealed pronounced genomic consequences of long-term isolation in relict Arabian populations of C. cerastes. We also detected extensive interspecific and intraspecific structural variation across major toxin gene regions, suggesting that genomic structural changes may contribute to variation in venom composition. These findings indicate that structural variation is consistent with previously reported differences in venom composition among Cerastes. Overall, our study underscores the value of integrative genomic approaches for disentangling the multiple evolutionary processes shaping complex adaptive traits such as venom.",
+          "url": "https://www.semanticscholar.org/paper/ee496f1bad3ace938a95e658b86e8c9047698aef",
+          "doi": "10.1186/s12864-026-13357-8",
+          "pmid": "",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://recercat.cat/bitstream/2072/495120/1/Mochales_2026.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "D",
+          "cited_by_count": 0,
+          "tldr": "W Whole genome sequencing data from 27 individuals was used to investigate the evolutionary history of the three species of the desert viper genus Cerastes, indicating that structural variation is consistent with previously reported differences in venom composition among Cerastes.",
+          "oa_status": "gold",
           "oa_pdf_source": "publisher",
           "journal_h_index": null,
           "journal_citedness": null,
@@ -92182,6 +92387,31 @@
           "cited_by_count": 5,
           "tldr": "GeneBench-Pro is introduced, an expanded and improved version of GeneBench that comprises harder problems across a wider breadth of domains and measures an emerging capability of long-horizon biological reasoning that remains unreliable.",
           "oa_status": "green",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Opportunities and Challenges in Translating Genomics into Population Health Impact: Lessons from Familial Hypercholesterolemia",
+          "authors": "Jeffery Osei, S. S. Kodukula, B. Otchere, Om Raval, W. Donaldy et al.",
+          "journal": "Public Health Genomics",
+          "date": "2026-07-21",
+          "abstract": "Abstract Background Familial hypercholesterolemia (FH) is a common, autosomal dominant genetic disorder characterized by lifelong elevations in low-density lipoprotein cholesterol and a markedly increased risk of premature atherosclerotic cardiovascular disease. Despite a well-defined genetic architecture, highly effective therapies, and strong evidence demonstrating the benefits of early identification and treatment, FH has historically remained underdiagnosed and undertreated worldwide. This persistent gap highlights broader challenges in translating genomic discovery into measurable population health impact. Summary In this review, we examine how initiatives led by the Centers for Disease Control and Prevention, the Family Heart Foundation, and other stakeholders have advanced awareness, case identification, surveillance, evidence-based care, and implementation of genomic medicine in cardiovascular disease prevention. Using the framework of the Essential Public Health Services – assessment, policy development, and assurance/implementation – we evaluate progress achieved, identify implementation barriers, and highlight opportunities and recommendations to strengthen the population-level impact of FH detection, treatment, and prevention efforts. Key Messages The FH experience provides valuable lessons for other genomic conditions, demonstrating that achieving public health benefit requires more than scientific discovery. Greater investment in implementation science, a continued focus on health equity, and sustained systems-level engagement will be essential to translate genomic knowledge into durable and scalable improvements in population health.",
+          "url": "https://www.semanticscholar.org/paper/4fa497f059be0daf2265313a8e093072ce9bf52a",
+          "doi": "10.1159/000553208",
+          "pmid": "42479637",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://karger.com/phg/article-pdf/doi/10.1159/000553208/4565410/000553208.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "D",
+          "cited_by_count": 1,
+          "tldr": "This review examines how initiatives led by the Centers for Disease Control and Prevention, the Family Heart Foundation, and other stakeholders have advanced awareness, case identification, surveillance, evidence-based care, and implementation of genomic medicine in cardiovascular disease prevention.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -95029,6 +95259,31 @@
           "journal_citedness": null,
           "is_fish": false,
           "tier": 1
+        },
+        {
+          "title": "Evolutionary genomics and divergence of Cacopsylla species with a special focus on the apple proliferation vectors Cacopsylla melanoneura and Cacopsylla picta",
+          "authors": "L. Ragionieri, L. Serbina, Erika Corretto, J. Howie, F. Cruz et al.",
+          "journal": "BMC Genomics",
+          "date": "2026-03-19",
+          "abstract": "Background The psyllid genus Cacopsylla includes several species that act as vectors for phytoplasma-associated diseases affecting plantations across Europe. Among them, Cacopsylla melanoneura and Cacopsylla picta are the primary vectors of ‘Candidatus Phytoplasma mali’, the phloem-restricted bacterium responsible for Apple Proliferation disease in Europe. To explore whether vector competence in these species reflects shared ancestry or independent evolution, we assembled mitochondrial and draft nuclear genomes of Italian populations of C. melanoneura and C. picta and reconstructed time-calibrated phylogenies using 13 mitochondrial protein-coding genes from 12 Cacopsylla species. Results Phylogenetic analyses revealed two major Cacopsylla clades (Clade I and II) whose divergence times range from the Early Miocene (18.4 MYA; 95% HPD: 10.8–27.5) to the Middle Miocene (12.7 MYA; 95% HPD: 9.7–16.0). Both C. melanoneura and C. picta are within Clade I, which is predominantly composed of univoltine species that overwinter on conifers. Within this clade, Cacopsylla melanoneura is more closely related to the plum psyllid Cacopsylla pruni than to the apple-associated Cacopsylla picta and Cacopsylla mali, the latter belonging to Clade II. Draft nuclear genomes revealed significant differences in size (438 Mb in C. melanoneura vs. 631 Mb in C. picta), largely attributed to repetitive elements. Comparative analyses of repetitive elements across Cacopsylla species revealed a recent expansion of transposable elements, particularly LINE elements, which were slightly more abundant in Clade I and contributed to the larger genome size observed in C. picta. Conclusions Collectively, our findings provide the first genomic resources for C. melanoneura, C. picta, and several other phytoplasma-vectoring Cacopsylla species. We established a robust mitogenomic phylogeny with divergence estimated for this genus showing the presence of two clades with the representatives predominantly associated with different overwintering strategies. Our results further indicate that vectorial capacity in Cacopsylla reflects an independent evolutionary trajectory rather than a shared ancestral origin. This evolutionary framework advances our understanding of the biology and origin of vector competence in this agriculturally important group. Supplementary Information The online version contains supplementary material available at 10.1186/s12864-026-12622-0.",
+          "url": "https://www.semanticscholar.org/paper/1e292184e793bd9a3cbfa36c9cebc927edda7bf8",
+          "doi": "10.1186/s12864-026-12622-0",
+          "pmid": "41857505",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://link.springer.com/content/pdf/10.1186/s12864-026-12622-0.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "D",
+          "cited_by_count": 3,
+          "tldr": "A robust mitogenomic phylogeny with divergence estimated for this genus is established showing the presence of two clades with the representatives predominantly associated with different overwintering strategies, and indicates that vectorial capacity in Cacopsylla reflects an independent evolutionary trajectory rather than a shared ancestral origin.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
         },
         {
           "title": "ARISE: Agent Reasoning with Intrinsic Skill Evolution in Hierarchical Reinforcement Learning",
@@ -104993,6 +105248,31 @@
           "tier": 1
         },
         {
+          "title": "Lake sturgeon (Acipenser fulvescens) growth and longevity estimated from adult capture–mark–recapture data",
+          "authors": "Edward A. Baker, S. Colborne, N. Auer, K. Scribner, Douglas L. Larson et al.",
+          "journal": "Journal of Fish Biology",
+          "date": "2026-04-28",
+          "abstract": "Abstract Effective fishery management policy depends on accurate life‐history data, particularly for harvested species. Longevity is a core life‐history trait that is directly related to annual survival and lifetime reproductive potential, but fish longevity is generally not well documented, particularly for long‐lived species. We used capture–mark–recapture data spanning 44 years as an alternative method to estimate sex‐specific adult lake sturgeon (Acipenser fulvescens) average annual growth and longevity for five populations in the Laurentian Great Lakes. We determined individual fish average annual growth and fit population and sex‐specific exponential lines for average annual growth as a function of fish length at initial capture. We used the exponential equations to estimate age for 180 cm fork length (FL) female and 160 cm FL male lake sturgeon from each population by sequential subtraction of annual growth increments and assuming age at onset of sexual maturity of 24 and 15 years for females and males, respectively. Average annual growth estimates varied between sexes and among populations and ranged from 0.26 to 1.15 cm year−1. Estimated ages also varied among populations. Age estimated for a 160 cm FL male lake sturgeon across the five populations ranged from 90 to 279 years. Age for a 180 cm FL female across populations ranged from 99 to 427 years. Our data suggest lake sturgeons live much longer than currently believed. High longevity and inferentially higher adult survival have important implications for sturgeons in general and support conservative harvest regulations for lake sturgeon fisheries.",
+          "url": "https://www.semanticscholar.org/paper/24be7a21591bf411ac35b444a577afa451e5e81d",
+          "doi": "10.1111/jfb.70478",
+          "pmid": "42050728",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13521699/pdf/JFB-109-849.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "E",
+          "cited_by_count": 1,
+          "tldr": "High longevity and inferentially higher adult survival have important implications for sturgeons in general and support conservative harvest regulations for lake sturgeon fisheries.",
+          "oa_status": "hybrid",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
+        {
           "title": "Implementation of pathogen genomics in clinical microbiology laboratories",
           "authors": "Andrew P Gador-Whyte, Norelle L. Sherry, A. Brischetto, P. Andersson, K. Bond et al.",
           "journal": "Clinical Microbiology Reviews",
@@ -107945,6 +108225,31 @@
           "tier": 0
         },
         {
+          "title": "Sex-specific gonadal transcriptome during early development of Siberian sturgeon",
+          "authors": "André Lasalle Gerla, Germán Benech-Correa, C. Klopp, D. Vizziano-Cantonnet",
+          "journal": "Biology of Sex Differences",
+          "date": "2026-02-02",
+          "abstract": "Sex determination and differentiation are complex processes shaped by a wide variety of molecular factors. In contrast to teleost species, many aspects of these processes remain poorly understood in basal non-teleost fishes such as the Siberian sturgeon (Acipenser baerii). Genetic sexing of this important aquaculture species now enables studies of undifferentiated males and females to identify factors involved in early sexual differentiation. Twelve undifferentiated Siberian sturgeon (six males, six females) were genetically sexed at 2.5 months of age. High-quality RNA was extracted from gonad samples, and transcriptomes were assembled using a reference dataset. Bioinformatic analyses were performed to identify sex-biased genes through differential expression analysis, Gene Ontology (GO) enriched terms, and classification of coding and non-coding sequences. Genes potentially associated with sex differentiation were identified in gonadal tissue. Female-biased genes included classical estrogens production genes (hsd17b1, cyp19a1, foxl2) and immediate early response genes known to react rapidly to estrogens (jun-b, c-fos, egr1), as well as genes not previously linked to estradiol (di-ras2, ier2, aanat). The enriched Gene Ontology results suggested that melatonin signaling and hypothalamic pathways may also contribute to female differentiation. In males, the well-known factor tbx1 was upregulated along with novel candidates (plin1, nrxn3, chs2, mmp9). No sex-biased genes related to androgen production were identified. By 2.5 months of age, sex-specific gonadal differences are already apparent in Siberian sturgeon. This study highlights the estrogen response pathway, including immediate early response genes described here for the first time in the context of fish gonadal differentiation. At the same time, an estrogen-independent ovarian pathway cannot be ruled out. Male differentiation appears to involve tbx1 together with new candidates for testis regulation in the absence of sex-biased androgen-producing enzymes. These novel genes expressed near the onset of sex differentiation merit further investigation. The first transcriptomic analysis of undifferentiated gonads in genetically sexed Siberian sturgeon reveals both established and newly identified genes activated near the onset of sex differentiation. Ovarian differentiation involves both estrogen-dependent and estrogen-independent factors. A novel set of male-biased genes expands the list of potential contributors to testis differentiation in fish. In animals, the development of ovaries or testes is a key step in their growth. This process involves many complex biological events. For many modern fish species, scientists already know a great deal about how this happens. However, in ancient fish like the Siberian sturgeon, much less is understood. Our goal was to explore how this process begins during early development in this species. We studied young sturgeons at two and a half months of age, before visible differences in their gonads appeared. Their sex was identified using genetic markers. We examined six males and six females, analyzing the activity of thousands of genes in their gonads using advanced sequencing technologies to see which genes were active early in sexual development. The female fish showed activation of some genes that respond rapidly to the hormone estrogen, alongside the well-known genes that help produce estrogens. We also detected activation of other genes that do not appear to depend directly on estrogens. These results suggest that additional signals, such as the hormone melatonin and possibly brain-derived factors — may also influence female gonadal development. In males, we identified new candidate genes that may play important roles in testis development. Interestingly, only one previously known male-related gene was activated, and we found no activation of genes involved in production of male hormones (androgens). By 2.5 months of age, sturgeons are already beginning to show sex-specific differences in their gonads. Our study uncovered new candidate genes that could explain how sex differentiation occurs in sturgeon, providing a foundation for future research on this ancient fish.",
+          "url": "https://www.semanticscholar.org/paper/300a6462d1eb4f65c0f7229c1ec2c4dd2ab2a4f2",
+          "doi": "10.1186/s13293-025-00810-8",
+          "pmid": "41629966",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://link.springer.com/content/pdf/10.1186/s13293-025-00810-8.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "E",
+          "cited_by_count": 1,
+          "tldr": "The first transcriptomic analysis of undifferentiated gonads in genetically sexed Siberian sturgeon reveals both established and newly identified genes activated near the onset of sex differentiation, highlighting the estrogen response pathway in fish gonadal differentiation.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
+        {
           "title": "Comparative genomics of Pantoea allii lineages and distribution of ecologically relevant traits",
           "authors": "G. Shin, Stefanie De Armas, Guillermo A. Galván, M. I. Siri, Mariah Rojas et al.",
           "journal": "Microbial Genomics",
@@ -109990,39 +110295,39 @@
     }
   },
   "stats": {
-    "total_count": 4152,
-    "new_this_week": 66,
+    "total_count": 4160,
+    "new_this_week": 68,
     "weekly_trend": [
       {
         "week": "2026-W44",
-        "count": 77
+        "count": 74
       },
       {
         "week": "2026-W45",
-        "count": 35
+        "count": 32
       },
       {
         "week": "2026-W46",
-        "count": 46
+        "count": 50
       },
       {
         "week": "2026-W47",
-        "count": 39
+        "count": 33
       },
       {
         "week": "2026-W48",
-        "count": 29
+        "count": 30
       },
       {
         "week": "2026-W49",
-        "count": 57
+        "count": 60
       }
     ],
     "tier_counts": {
       "1": 577,
       "2": 0,
       "3": 0,
-      "0": 3575
+      "0": 3583
     }
   }
 }
