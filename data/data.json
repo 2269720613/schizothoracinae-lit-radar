@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:44:13Z",
+  "generated_at": "2026-12-13T21:01:04Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -10980,6 +10980,28 @@
           "tier": 0
         },
         {
+          "title": "Chromosomal-Scale Genome Assemblies Reveal Structural Genomic Variation Between Two Hybridizing Pitcairnia Species.",
+          "authors": "Manuppella Tavares M, Aecyo P, Mattos JS, Costa L, Canal D, Varani A, Pinheiro F, Rieseberg LH, Riaño-Pachón DM, Palma-Silva C.",
+          "journal": "",
+          "date": "2027-01-01",
+          "abstract": "Genomic resources are fundamental for investigating how species diverge despite ongoing gene flow, and reference genomes remain limited for Neotropical lineages. Moreover, despite increasing evidence for the evolutionary importance of hybridization, its prevalence and genomic consequences in Neotropical lineages remain understudied. To address these gaps, we sequenced, assembled and annotated high-quality chromosome-level genomes of two Neotropical bromeliad species (Pitcairnia albiflos and P. staminea), which were previously shown to have diverged with gene flow. Comparative genomic analyses revealed a highly conserved synteny, seven chromosomal inversions, genome size variation (527 vs. 558 Mb) and differences in transposable element (TE) abundance, with the P. staminea genome exhibiting higher TE content. We identified genes with Ka/Ks > 1 as candidates for positive selection, primarily located outside chromosomal inversions. Gene family evolution analyses revealed lineage-specific expansions associated with terpenoid and isoprenoid metabolism in the P. staminea and lipid biosynthetic processes in P. albiflos. Together, these chromosome-level genomes provide valuable genomic resources and reveal structural genomic differences between the assemblies, establishing a framework for future population-level studies testing their potential contribution to divergence and reproductive isolation during speciation with gene flow.",
+          "url": "https://europepmc.org/article/MED/43177729",
+          "doi": "10.1111/1755-0998.70247",
+          "pmid": "43177729",
+          "pmcid": "PMC13862805",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13862805?pdf=render",
+          "full_text_url": "https://doi.org/10.1111/1755-0998.70247",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Hepatocyte-derived ambient RNA is reproducibly observed across independent liver single-cell RNA sequencing datasets and persists despite computational correction",
           "authors": "Corbett R, Bailey M, Chan S, Habington P, Laskin J, Marra M.",
           "journal": "",
@@ -10999,6 +11021,28 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Adaptive genomic variation helps to reassess management units of Siberian taimen (Hucho taimen, Salmonidae) in Mongolia and adjacent Russia.",
+          "authors": "Batsukh T, Szatmári L, Dechingavaa TA, Sukhanova LV, Bogdanov BE, Byambadash SE, Chuluunbat B, Chananbaatar A, Gankhuyag G, Sramkó G.",
+          "journal": "",
+          "date": "2026-12-11",
+          "abstract": "The Siberian taimen (Hucho taimen), a prized species for recreational fishing in Northeast Asia, is increasingly vulnerable due to habitat change and overfishing. Although previous studies using various molecular approaches have provided valuable insights into its population structure, a comprehensive and fine-scale genomic assessment has remained lacking. In this study, we used a Restriction Site-Associated DNA sequencing (RADseq) approach to examine the genetic diversity and structure of Siberian taimen across all major river systems in Mongolia and adjacent regions of Russia. Analyses of genome-wide SNPs corroborated previous evidence for a profound split between populations of the two main drainages, the Pacific Ocean and Arctic Sea drainages. We provide a detailed assessment of genetic structure that identifies a previously undiscovered genetic unit in the Lesser Yenissei basin within the Arctic Sea drainage. We also provide evidence for a watershed shift involving a headwater population of the Angara basin. The newly identified Lesser Yenissei cluster represents an additional conservation-relevant genetic unit within Mongolian taimen, while the unexpected affinity between populations from different watersheds cautions against delineating management units solely on the basis of present-day hydrography. Putatively adaptive loci (5.6%) strongly influenced genetic structure, suggesting that local adaptation may contribute to the distinctiveness of the Lesser Yenissei drainage. Our results indicate the presence of three management units in Mongolia: the Pacific drainage, the Selenge watershed, and the Lesser Yenissei watershed. Recognizing these units has important implications for the conservation management of Siberian taimen in Mongolia, particularly by providing an evidence-based framework for minimizing the risk of outbreeding depression among divergent population clusters. Overall, our results show that genomic data can reveal conservation units that are not evident from present-day hydrography alone, highlighting the need to consider both neutral and putatively adaptive genetic variation in management planning for riverine salmonids.",
+          "url": "https://europepmc.org/article/MED/43171361",
+          "doi": "10.1371/journal.pone.0363050",
+          "pmid": "43171361",
+          "pmcid": "PMC13862333",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13862333?pdf=render",
+          "full_text_url": "https://doi.org/10.1371/journal.pone.0363050",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
           "tier": 0
         },
         {
@@ -44876,6 +44920,28 @@
           "tier": 0
         },
         {
+          "title": "Transcription termination safeguards quiescent chromatin for faithful cell-cycle reentry.",
+          "authors": "Prashanth AK, Bhardwaj A, Kadumuri RV, Chavali S, Chalamcharla VR.",
+          "journal": "",
+          "date": "2026-12-11",
+          "abstract": "Quiescence is a conserved program of endurance and readiness in noncycling cells that is fundamental to the longevity of eukaryotic lineages, from clonal microbial populations to human regenerative tissues. While this G<sub>0</sub> state is universally associated with a compact chromatin organization, the active safeguards that preserve this structural template-and their necessity for future division competence and fidelity-remain unknown. Here we show, using fission yeast as a model, that chromatin structural maintenance in quiescence requires the enforcement of transcription termination by the conserved factor Ppn1<sup>PNUTS/Ref2</sup>. We identify a minimal disordered region in Ppn1 that resolves a physical conflict in the quiescent genome by preventing the transcriptional \"eviction\" of cohesin. Loss of this safeguard drives a progressive structural erosion that deregulates cyclin- dependent kinase dynamics and causes lethal aneuploidy upon cell-cycle reentry. Notably, this deterioration is not an inevitable terminal state; reestablishing termination via a brief Ppn1 pulse resets division fidelity by stabilizing a core de novo cohesin landscape. These findings redefine quiescent chromatin as an actively maintainable blueprint rather than a passive standby state established at G<sub>0</sub> entry. We propose that \"quiescence exhaustion\" is driven by transcriptional stress eroding genomic organization, defining a structural limit to cellular longevity.",
+          "url": "https://europepmc.org/article/MED/43171470",
+          "doi": "10.1126/sciadv.aei0720",
+          "pmid": "43171470",
+          "pmcid": "PMC13860328",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13860328?pdf=render",
+          "full_text_url": "https://doi.org/10.1126/sciadv.aei0720",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Gastric Variceal Hemorrhage in a Patient With Sclerodactyly: An Unexpected Cause of Hematemesis in Limited Cutaneous Systemic Sclerosis",
           "authors": "Khemchandani N.",
           "journal": "",
@@ -53292,6 +53358,31 @@
           "tier": 1
         },
         {
+          "title": "Telomere-to-telomere genome assembly and a pangenome for the rat",
+          "authors": "Kai Li, Julia L. Ciosek, S. Koren, A. Phillippy, Ya-Ming Zhu et al.",
+          "journal": "Cell Genomics",
+          "date": "2026-08-01",
+          "abstract": "Summary We report a complete rodent telomere-to-telomere genome assembly from the brown rat, Rattus norvegicus. Annotation was enriched with multi-tissue long-read RNA sequencing and uncovered numerous novel genes. Assembly of both sex chromosomes reveals the absence of gene coding in the presumed pseudo-autosomal regions and the presence of centromeric satellite repeats on distal chromosome Y (chrY). We provide evidence of meiotic conjunction between Xp and Yq. The genome assembly reveals several expanded autosomal regions enriched for testis-expressed genes. Finally, we have generated a pangenome from recent high-quality assemblies of 8 distinct inbred rat strain genomes. This allows the strain-specific distribution of structural variation to be examined. Non-allelic homologous recombination has produced multiple copies of several genes with evidence of transcription from duplicated copies.",
+          "url": "https://www.semanticscholar.org/paper/05e40089875e2fef95ef891fb31d60f403aeaee9",
+          "doi": "10.1016/j.xgen.2026.101281",
+          "pmid": "42561951",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://digitalcommons.library.tmc.edu/cgi/viewcontent.cgi?article=1096&context=molecular_med",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "C",
+          "cited_by_count": 2,
+          "tldr": "A complete rodent telomere-to-telomere genome assembly from the brown rat, Rattus norvegicus is reported and several expanded autosomal regions enriched for testis-expressed genes are revealed.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "id": "10.3390/ijms27156834",
           "title": "Extracellular Alpha-Satellite DNA in Human Plasma as a Candidate Biomarker for Bladder Cancer Detection: Preliminary Evidence Using Digital PCR.",
           "authors": [
@@ -59375,6 +59466,31 @@
           "tier": 0
         },
         {
+          "title": "A near-complete genome assembly of onion resolves its genomic architecture, origin, and evolution",
+          "authors": "Pengzheng Lei, Yong-Ting Zhang, Yu Ma, D. Zhao, Ke Ni et al.",
+          "journal": "Plant Communications",
+          "date": "2026-03-01",
+          "abstract": "Long-standing controversy over the origin of onion has been compounded by pervasive discordance among phylogenetic inferences, largely due to the absence of a fully resolved reference genome and genome-wide population analyses. Here, we present DH066619-V2, a near-complete genome assembly of onion (Allium cepa) spanning 15.86 Gb, providing unprecedented contiguity for resolving complex repeat architectures. Fine-scale reconstruction of subtelomeric satellite arrays reveals pronounced structural diversity and uncovers a massive, previously overlooked accumulation of large retrotransposon derivatives (LARDs), shedding new light on the mechanisms driving onion genome expansion and lineage-specific evolutionary trajectories within Allium. Population analyses of 122 accessions reconcile conflicting phylogenetic inferences regarding onion origin and trace a photoperiod-driven dispersal history during onion diversification, providing strong genomic support for Allium vavilovii as the wild progenitor. Focusing on S-cytoplasmic male sterility (S-CMS), a cornerstone trait in modern onion hybrid breeding, we delineate the physical interval of the Ms locus and propose that it was introduced into cultivated onion via alien introgression, with Allium roylei as a likely donor of both the S-CMS cytoplasm and the Ms locus. Overall, these results provide a valuable genomic resource for understanding onion genome evolution and facilitate future genetic improvement.",
+          "url": "https://www.semanticscholar.org/paper/d67109152aac2a17e4f17a20ec619f731a3a62c2",
+          "doi": "10.1016/j.xplc.2026.101825",
+          "pmid": "41846313",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://www.cell.com/plant-communications/pdf/S2590-3462(26)00133-1.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "C",
+          "cited_by_count": 3,
+          "tldr": "A near-complete genome assembly of onion (Allium cepa), providing unprecedented contiguity for resolving complex repeat architectures and fine-scale reconstruction of subtelomeric satellite arrays reveals pronounced structural diversity and uncovers a massive, previously overlooked accumulation of large retrotransposon derivatives (LARDs).",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "id": "10.1093/bioinformatics/btag112",
           "title": "Finding low-complexity DNA sequences with longdust.",
           "authors": [
@@ -62148,6 +62264,31 @@
           "track": "C",
           "cited_by_count": 3,
           "tldr": "Comparative analysis revealed that the flax genomes are generally quite similar at the chromosome level, with only a few large-scale differences, and two near-T2T (telomere-to-telomere) flax genomes were assembled from the ONT simplex R10.4.1 data and the Hifiasm algorithm optimized for ONT reads.",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "High‐Quality Genome Assembly and Annotation of Ceratonia siliqua Provide Insights Into the Secondary Loss of Symbiotic Nitrogen Fixation",
+          "authors": "A. Bibi, P. Ioannidis, C. Spilianakis, Maria Vasilarou, Christos Bazakos et al.",
+          "journal": "Physiologia Plantarum",
+          "date": "2026-01-01",
+          "abstract": "The carob tree (Ceratonia siliqua L.), an evergreen legume native to West Asia and long cultivated throughout the Mediterranean basin, is valued for its drought tolerance, nutritious pods, and ecological value. Despite its economic and environmental importance, genomic resources for this species have been limited. Here, we present a high‐quality, chromosome‐scale genome assembly of C. siliqua, generated using PacBio HiFi long‐read and Hi‐C sequencing technologies. The final assembly spans 501.39 Mb, organized into 12 pseudomolecules, with a scaffold N50 of 39.58 Mb. Genome annotation identified 30,295 protein‐coding gene models, with 99.5% completeness according to conserved single‐copy orthologs. Repetitive elements account for 52.2% of the genome, primarily long terminal repeat (LTR) retrotransposons of the Gypsy and Copia families. Comparative orthology analysis with 24 other plant genomes revealed conserved gene content and a substantial number of species‐specific genes in C. siliqua. Demographic inference using the PSMC model indicated historical population size fluctuations, with convergence in effective population size between Cretan and Moroccan populations approximately 50,000 years ago. Notably, we investigated the potential for symbiotic nitrogen fixation, a trait ancestral to legumes. Genomic evidence suggests pseudogenization of key nodulation genes (NIN and RPG), consistent with ecological observations of the absence of root nodules. These results support the hypothesis of a secondary loss of nodulation in C. siliqua. This genome provides a valuable resource for evolutionary, ecological, and agricultural studies, particularly for understanding legume adaptation to Mediterranean climates and the molecular basis of symbiotic regression.",
+          "url": "https://www.semanticscholar.org/paper/0c7eea07632e8640bbdbc6e759c894a6a18cb8e2",
+          "doi": "10.1111/ppl.70803",
+          "pmid": "41716122",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ppl.70803",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "C",
+          "cited_by_count": 2,
+          "tldr": "Genomic evidence suggests pseudogenization of key nodulation genes (NIN and RPG), consistent with ecological observations of the absence of root nodules, and support the hypothesis of a secondary loss of nodulation in C. siliqua.",
+          "oa_status": "hybrid",
+          "oa_pdf_source": "publisher",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -112230,8 +112371,8 @@
     }
   },
   "stats": {
-    "total_count": 4233,
-    "new_this_week": 52,
+    "total_count": 4237,
+    "new_this_week": 55,
     "weekly_trend": [
       {
         "week": "2026-W44",
@@ -112239,30 +112380,30 @@
       },
       {
         "week": "2026-W45",
-        "count": 48
+        "count": 46
       },
       {
         "week": "2026-W46",
-        "count": 41
+        "count": 42
       },
       {
         "week": "2026-W47",
-        "count": 33
+        "count": 30
       },
       {
         "week": "2026-W48",
-        "count": 63
+        "count": 62
       },
       {
         "week": "2026-W49",
-        "count": 40
+        "count": 44
       }
     ],
     "tier_counts": {
       "1": 582,
       "2": 0,
       "3": 0,
-      "0": 3651
+      "0": 3655
     }
   }
 }
