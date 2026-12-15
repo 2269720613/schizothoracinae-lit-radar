@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:01:04Z",
+  "generated_at": "2026-12-15T00:51:25Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -24151,6 +24151,32 @@
           "cited_by_count": 1,
           "tldr": "The results update the infrageneric taxonomy of Strobilanthes and demonstrate that widespread gene flow and historical climate fluctuations may have together contributed to the diversification of Strobilanthes.",
           "oa_status": "gold",
+          "openalex_source_id": "S4210171315",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Phylogenomics of Strobilanthes (Acanthaceae): Updates infrageneric relationships and highlights widespread gene flow and climatic change in diversification",
+          "authors": "Ji-Rui Cao, Shu Wang, S. Huang, Yu-Song Huang, Yun-Fei Deng",
+          "journal": "Plant Diversity",
+          "date": "2026-08-01",
+          "abstract": "Phylogenomics provides a powerful framework for exploring the impact of biological processes and environmental oscillations on the evolutionary dynamics of biomes. The genus Strobilanthes, which has probably undergone hybridization events and historical climatic changes, represents a suitable model for investigating these evolutionary processes. Here, we present the first phylogenomic analysis of Strobilanthes based on 1206 single copy nuclear genes and whole plastomes from 81 species to reconstruct its phylogenetic relationships and evolutionary history. We further investigated the underlying causes of phylogenetic conflicts and assessed the role of gene flow in its diversification. The results are as follows: 1) A revised phylogenetic framework comprising 12 clades was proposed for Strobilanthes based on combined phylogenetic and morphological evidence, which contradicts two traditional taxonomic classifications; 2) Discordance analyses indicated that gene tree-species tree conflicts were mainly caused by incomplete lineage sorting, whereas cytonuclear discordance mostly resulted from gene flow; 3) Hybridization and introgression analyses revealed extensive hybridization events, suggesting that gene flow has been pervasive in the evolutionary history of Strobilanthes; 4) Divergence time estimation showed that the rapid divergence of main clades and a shift in diversification rate coincided with the intensification of the East Asian monsoon during 15.5–13 Ma. These results update the infrageneric taxonomy of Strobilanthes and demonstrate that widespread gene flow and historical climate fluctuations may have together contributed to the diversification of Strobilanthes.",
+          "url": "https://www.semanticscholar.org/paper/6d3a2ae0f70df9dadef2e46e612a5723814a7e00",
+          "doi": "10.1016/j.pld.2026.07.021",
+          "pmid": "43144283",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13839638/pdf/",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "B",
+          "cited_by_count": 1,
+          "tldr": "The results update the infrageneric taxonomy of Strobilanthes and demonstrate that widespread gene flow and historical climate fluctuations may have together contributed to the diversification of Strobilanthes.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
           "openalex_source_id": "S4210171315",
           "journal_h_index": null,
           "journal_citedness": null,
@@ -112371,39 +112397,39 @@
     }
   },
   "stats": {
-    "total_count": 4237,
-    "new_this_week": 55,
+    "total_count": 4238,
+    "new_this_week": 37,
     "weekly_trend": [
       {
-        "week": "2026-W44",
-        "count": 64
-      },
-      {
         "week": "2026-W45",
-        "count": 46
+        "count": 34
       },
       {
         "week": "2026-W46",
-        "count": 42
+        "count": 53
       },
       {
         "week": "2026-W47",
-        "count": 30
+        "count": 33
       },
       {
         "week": "2026-W48",
-        "count": 62
+        "count": 33
       },
       {
         "week": "2026-W49",
-        "count": 44
+        "count": 75
+      },
+      {
+        "week": "2026-W50",
+        "count": 26
       }
     ],
     "tier_counts": {
       "1": 582,
       "2": 0,
       "3": 0,
-      "0": 3655
+      "0": 3656
     }
   }
 }
