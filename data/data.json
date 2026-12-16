@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:51:25Z",
+  "generated_at": "2026-12-16T01:59:06Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -10,6 +10,95 @@
         "Schizopygopsis"
       ],
       "papers": [
+        {
+          "id": "10.1016/j.ympev.2026.108800",
+          "title": "Chromosome-specific rediploidization and introgression impact phylogenetic inference in a young autopolyploid lineage.",
+          "authors": [
+            "Ji D",
+            "Xiao S",
+            "Xie C",
+            "Gao H",
+            "Ma K",
+            "Zhou Y",
+            "Fu S",
+            "Li J",
+            "Li W",
+            "Xiang Y",
+            "Xu P",
+            "Yang J",
+            "Zhu J",
+            "Li H",
+            "Lu Y",
+            "Wang H",
+            "Ma Z",
+            "Zhou C",
+            "Han Z",
+            "Xu L",
+            "Liu H"
+          ],
+          "journal": "Molecular phylogenetics and evolution",
+          "date": "2026-12-14",
+          "doi": "10.1016/j.ympev.2026.108800",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186837/",
+          "abstract": "",
+          "track": "A",
+          "source": "PubMed",
+          "is_oa": false,
+          "oa_status": "closed",
+          "openalex_source_id": "S96989847",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 1
+        },
+        {
+          "title": "Chromosome-specific rediploidization and introgression impact phylogenetic inference in a young autopolyploid lineage.",
+          "authors": "Ji D, Xiao S, Xie C, Gao H, Ma K, Zhou Y, Fu S, Li J, Li W, Xiang Y, Xu P, Yang J, Zhu J, Li H, Lu Y, Wang H, Ma Z, Zhou C, Han Z, Xu L, Liu H.",
+          "journal": "",
+          "date": "2026-12-14",
+          "abstract": "Whole-genome duplication (WGD) is a powerful engine of genomic innovation, yet the impact of autopolyploidy and subsequent rediploidization on evolutionary and phylogenetic inference remains poorly understood in vertebrates. Here, we use snow carps (Schizothoracinae), a young autopolyploid lineage from the Qinghai-Tibetan Plateau (QTP), to dissect how rediploidization dynamics and historical introgression jointly shape phylogenetic reconstruction and genome evolution. We present long-read genome assemblies for seven snow carp species representing both morphologically basal and specialised lineages. Comparative genomic analyses reveal that all snow carps are autotetraploids with varying degrees of chromosomal fusions, which increase progressively from morphologically basal to specialised lineages. Phylogenomic reconstruction based on whole-genome data uncovers pervasive conflicts in gene tree topologies, primarily driven by historical introgression and incomplete lineage sorting. By integrating ohnolog phylogenies and Hi-C contact maps, we demonstrate that the apparent heterogeneity in WGD histories reflects chromosome-specific and asynchronous rediploidization following a single ancestral autopolyploidization event. Our findings redefine the evolutionary trajectory of snow carps, highlighting how genome duplication, chromosomal fusions, and population dynamics collectively complicate evolutionary and phylogenetic analyses.",
+          "url": "https://europepmc.org/article/MED/43186837",
+          "doi": "10.1016/j.ympev.2026.108800",
+          "pmid": "43186837",
+          "pmcid": "",
+          "is_oa": false,
+          "in_pmc": false,
+          "pdf_url": "",
+          "full_text_url": "https://doi.org/10.1016/j.ympev.2026.108800",
+          "source": "europepmc",
+          "track": "A",
+          "cited_by_count": 0,
+          "oa_status": "closed",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
+        {
+          "id": "10.17102/bjrd.rub.15.2.005",
+          "title": "Comparative Assessment of Habitat Characteristics and Suitability for the White-bellied Heron (Ardea insignis) at Two Sites along the Punatsangchhu River, Bhutan",
+          "authors": [
+            "Yangchen Lhamo"
+          ],
+          "journal": "Bhutan Journal of Research and Development",
+          "date": "2026-12-14",
+          "doi": "10.17102/bjrd.rub.15.2.005",
+          "url": "https://openalex.org/W7252306640",
+          "abstract": "The White-bellied Heron (Ardea insignis) is Critically Endangered, with fewer than 60 confirmed individuals worldwide. In Bhutan, its population is declining in Zone I but increasing in Zone III, yet the habitat differences behind these trends are poorly understood. We tested whether heron abundance relates to prey diversity and water quality. During winter, we sampled 19 reaches across two contrasting sites for fish, macroinvertebrates and water chemistry. Census data (2003 to 2023) confirmed a significant decline at Site I and an increase at Site II. Fish diversity was higher at Site II, though Schizothorax richardsonii dominated both sites. Fish counts were lowest near dams, roads and bridges. Sensitive EPT taxa made up 59.8% of macroinvertebrates at Site I and 63.2% at Site II. Both sites scored 4 on the HKH Biotic Index, suggesting stress despite good water chemistry. Higher prey diversity and slightly better water quality coincide with heron increases, but the findings are correlative. Future studies should sample across seasons, measure disturbance quantitatively and cover wider areas.",
+          "track": "A",
+          "source": "OpenAlex",
+          "openalex_source_id": "S4387279115",
+          "source_type": "journal",
+          "source_is_core": false,
+          "is_oa": true,
+          "oa_status": "gold",
+          "pdf_url": "https://www.bjrd.com.bt/article/download/564/bjrd",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
         {
           "id": "10.3897/bdj.14.e213880",
           "title": "Fish diversity in Gahai Lake on the Qinghai-Tibet Plateau revealed by environmental DNA metabarcoding",
@@ -11002,6 +11091,28 @@
           "tier": 0
         },
         {
+          "title": "Historical biogeography and population genetic structure of the giant gilded catfish (Brachyplatystoma rousseauxii): Expanding Humboldtian connectivity routes between the Orinoco and Amazon River basins.",
+          "authors": "Martínez JG, Sanchez-Bernal D, Hernández-Rangel S, Batista J, Caballero SJ, Farias IP, Hrbek T.",
+          "journal": "",
+          "date": "2026-12-14",
+          "abstract": "Understanding the evolutionary history of species within a geographic context is key to historical biogeography, as it reveals how geological and climatic changes shaped biodiversity. This is especially important in ecologically significant regions like the Amazon and Orinoco basins. Together, they host the world's greatest freshwater fish diversity (~3,500 species), sharing a common but not yet fully understood evolutionary history. The gilded catfish (Brachyplatystoma rousseauxii), an ancient species widely distributed as a metapopulation in the Neotropics, is an important model for studying past connectivity, divergence, and historical processes shaping fish diversity between these basins. This study analyzed the genetic structure, connectivity routes, and demographic history of B. rousseauxii using nuclear (microsatellite and ddRADseq) and mitochondrial DNA. Population structure analyses and coalescent models indicate that B. rousseauxii populations from the Orinoco and Amazon basins are genetically distinct, with no detectable current gene flow. However, our results support the occurrence of a possible secondary contact event after the divergence, with the Boa Vista population retaining the genetic signal of this process. The ancestral population split occurred at the Rupununi Portal around 2.54 Ma (ddRAD) or 1.31 Ma (mtDNA). Then, the species colonized the Branco and Orinoco Rivers ~1.90 Ma (ddRAD) or 0.6 Ma (mtDNA), rapidly expanding in the Orinoco (>1.3 or >0.29 Ma), while colonization of the Amazon from the Branco River was more recent (≤1.0 or ≤0.15 Ma). Population expansion signal was detected in the Orinoco (~0.20 Ma), whereas the Amazon remained stable. Our findings suggest that the rise of the Vaupés Arch in the Late Miocene does not explain the observed genetic divergence. Likewise, the Casiquiare Canal and Japurá-Guaviare headwaters are not connectivity routes between basins. Instead, the Rupununi Portal, including the recent capture of the Branco River by the Negro River, was the last point of connection and played a key role in shaping B. rousseauxii's distribution. These findings provide insights into Neotropical fish biogeography and the historical configuration of the Orinoco and Amazon basins.",
+          "url": "https://europepmc.org/article/MED/43185999",
+          "doi": "10.1371/journal.pone.0356301",
+          "pmid": "43185999",
+          "pmcid": "PMC13869158",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13869158?pdf=render",
+          "full_text_url": "https://doi.org/10.1371/journal.pone.0356301",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Hepatocyte-derived ambient RNA is reproducibly observed across independent liver single-cell RNA sequencing datasets and persists despite computational correction",
           "authors": "Corbett R, Bailey M, Chan S, Habington P, Laskin J, Marra M.",
           "journal": "",
@@ -11361,6 +11472,31 @@
           "source": "europepmc",
           "track": "B",
           "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Population genetics of the biological control agent\n Calosoma sycophanta\n (Coleoptera: Carabidae) distributed in\n Pinus brutia\n Ten. forests of the Mediterranean Region in Türkiye based on\n mtDNA\n sequences",
+          "authors": "İ. B. Karaceylan, I. Şen, M. Tabur",
+          "journal": "Agricultural and Forest Entomology",
+          "date": "2026-12-07",
+          "abstract": "The predatory beetle\n Calosoma sycophanta\n (Linnaeus, 1758) (Coleoptera: Carabidae) is a vital biological control agent for lepidopteran pests such as the pine processionary moth\n Thaumetopoea wilkinsoni\n (Tams, 1924) (Lepidoptera: Notodontidae) in Turkey's\n Pinus brutia\n Ten. (Pinales: Pinaceae) forests. Despite its importance, its population genetics remain understudied.\n \n \n \n This study used mitochondrial COI sequences from 100 samples across five Mediterranean populations to investigate genetic diversity and population structure.\n \n \n \n Analysis revealed 35 haplotypes with high haplotype (\n h\n = 0.885 ± 0.023) and nucleotide (\n π\n = 0.01027 ± 0.00034) diversity, compatible with Anatolia's hypothesised role as a glacial refugium.\n \n \n \n BAPS analysis identified three genetic clusters: Cluster 1 was widespread, Cluster 2 was dominant in the Antalya (ANT) population, and Cluster 3 showed higher diversity, suggesting a more stable, older lineage.\n \n \n Neutrality indices indicated demographic expansion for Clusters 1 and 2, while mismatch distribution analysis estimated expansion times of approximately 164 kya for Cluster 1 and 586 kya for Cluster 3, placing these events within the Pleistocene glacial cycles.\n \n \n \n Population structure (\n Φ\n st) showed significant differentiation in Antalya, while Analysis of Molecular Variance (AMOVA) revealed that 87.40% of genetic variation resides within populations.\n \n \n \n This indicates substantial sharing of mitochondrial variation among populations, although the observed pattern may reflect a combination of historical connectivity, natural dispersal and anthropogenic translocations.\n \n \n \n These findings provide a baseline for improving biological control strategies and understanding the evolutionary dynamics of\n C. sycophanta\n . Future research should incorporate nuclear markers and expanded sampling to refine these insights.",
+          "url": "https://www.semanticscholar.org/paper/7f6e8e056727a92f4cb64befdfa4702b15859df5",
+          "doi": "10.1111/afe.70104",
+          "pmid": "",
+          "pmcid": "",
+          "is_oa": false,
+          "in_pmc": false,
+          "pdf_url": "",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "B",
+          "cited_by_count": 0,
+          "tldr": null,
+          "oa_status": "closed",
+          "openalex_source_id": "S27810548",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -44901,6 +45037,80 @@
           "tier": 0
         },
         {
+          "id": "10.1101/gr.281944.126",
+          "title": "Polymorphic 3D genome architecture mediated by transposable elements in Drosophila",
+          "authors": [
+            "Harsh G. Shukla",
+            "Yuheng Huang",
+            "Yi Zita Gao",
+            "Grace Yuh Chwen Lee"
+          ],
+          "journal": "Genome Research",
+          "date": "2026-12-14",
+          "doi": "10.1101/gr.281944.126",
+          "url": "https://openalex.org/W7125608345",
+          "abstract": "The three-dimensional (3D) folding of the genome plays a crucial role in genome regulation. However, how 3D genome structure varies between individuals and consequently influences genome function and evolution remains poorly understood. One potential source of this variation is transposable elements (TEs), genomic parasites whose location and composition vary between species and individuals. Hosts silence TEs by enriching them with repressive epigenetic marks, turning euchromatic TEs into heterochromatin islands, which have been shown to spatially interact with pericentromeric heterochromatin (PCH). Because most TE insertions are present in only a few individuals within Drosophila populations, we ask whether TE polymorphism generates variation in 3D genome organization through TE-PCH interactions. We perform deep-coverage Hi-C of two wild-type Drosophila strains and develop a Hi-C analysis framework enabling allelic comparisons of spatial interactions with PCH. Supporting our hypothesis, nearly 40% of strain-specific euchromatic TEs cause their flanking regions to be spatially closer to PCH than TE-free homologous alleles, with similar frequencies observed for both telomere-proximal and centromere-proximal TEs. H3K9me3 enrichment is the most defining feature of TEs involved in PCH interactions, revealing a chromatin-based mechanism broadly applicable across TE families and genome locations. This contrasts with prior studies showing that only specific TE families shape 3D genome structure through sequence-specific mechanisms. Importantly, TEs involved in PCH interactions may reduce the expression of adjacent genes and are evolutionarily young, indicating stronger selection against them. Our study reveals a previously uncharacterized mechanism by which TEs influence the function and evolution of host genomes by generating polymorphic 3D genome organization.",
+          "track": "C",
+          "source": "OpenAlex",
+          "openalex_source_id": "S43092948",
+          "source_type": "journal",
+          "source_is_core": false,
+          "is_oa": true,
+          "oa_status": "green",
+          "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/01/22/2026.01.19.697799.full.pdf",
+          "oa_pdf_source": "repository",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 1
+        },
+        {
+          "title": "Polymorphic 3D genome architecture mediated by transposable elements in &lt;i&gt;Drosophila&lt;/i&gt;.",
+          "authors": "Shukla HG, Huang Y, Gao ZY, Lee YCG.",
+          "journal": "",
+          "date": "2026-12-14",
+          "abstract": "The three-dimensional (3D) folding of the genome plays a crucial role in genome regulation. However, how 3D genome structure varies between individuals and consequently influences genome function and evolution remains poorly understood. One potential source of this variation is transposable elements (TEs), genomic parasites whose location and composition vary between species and individuals. Hosts silence TEs by enriching them with repressive epigenetic marks, turning euchromatic TEs into heterochromatin islands, which have been shown to spatially interact with pericentromeric heterochromatin (PCH). Because most TE insertions are present in only a few individuals within <i>Drosophila</i> populations, we ask whether TE polymorphism generates variation in 3D genome organization through TE-PCH interactions. We perform deep-coverage Hi-C of two wild-type <i>Drosophila</i> strains and develop a Hi-C analysis framework enabling allelic comparisons of spatial interactions with PCH. Supporting our hypothesis, nearly 40% of strain-specific euchromatic TEs cause their flanking regions to be spatially closer to PCH than TE-free homologous alleles, with similar frequencies observed for both telomere-proximal and centromere-proximal TEs. H3K9me3 enrichment is the most defining feature of TEs involved in PCH interactions, revealing a chromatin-based mechanism broadly applicable across TE families and genome locations. This contrasts with prior studies showing that only specific TE families shape 3D genome structure through sequence-specific mechanisms. Importantly, TEs involved in PCH interactions may reduce the expression of adjacent genes and are evolutionarily young, indicating stronger selection against them. Our study reveals a previously uncharacterized mechanism by which TEs influence the function and evolution of host genomes by generating polymorphic 3D genome organization.",
+          "url": "https://europepmc.org/article/MED/43187429",
+          "doi": "10.1101/gr.281944.126",
+          "pmid": "43187429",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/01/22/2026.01.19.697799.full.pdf",
+          "full_text_url": "https://doi.org/10.1101/gr.281944.126",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "oa_status": "green",
+          "oa_pdf_source": "repository",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps.",
+          "authors": "Gross C, Potabattula R, Cheng F, Leuchtenberg S, Hartung HS, Kristmann B, Buena-Atienza E, Casadei N, Ossowski S, Riess O.",
+          "journal": "",
+          "date": "2026-12-14",
+          "abstract": "Telomere-to-telomere genome assembly has advanced human genomics by resolving previously inaccessible regions. However, most diploid assemblies rely on multiple sequencing technologies, limiting scalability and accessibility. Here, we present a streamlined Nanopore-only workflow, combining ultra-long reads and chromatin contact data. Across 23 genetically diverse individuals, we generate 360 gapless chromosomes and 446 near-complete genome scaffolds. An additional assembly of HG002 achieves high consensus accuracy in non-repetitive sequence and genome-wide, including satellite arrays, without using Duplex sequencing or hybrid polishing. Assembly continuity, gene completeness, and structural variant detection are comparable to established multi-platform reference assemblies. Chromatin contact data enable chromosome-scale haplotype phasing without parental information, while methylation patterns identify parental origin. Integrated methylation and three-dimensional genome analyses reveal allele-specific chromatin organization and clear signatures of X-chromosome inactivation. Our openly accessible dataset enables scalable generation of high-quality diploid genome assemblies, phased methylomes, and three-dimensional genome maps using a single sequencing platform.",
+          "url": "https://europepmc.org/article/MED/43181480",
+          "doi": "10.1038/s41467-026-80297-y",
+          "pmid": "43181480",
+          "pmcid": "PMC13864741",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13864741?pdf=render",
+          "full_text_url": "https://doi.org/10.1038/s41467-026-80297-y",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Transcription termination safeguards quiescent chromatin for faithful cell-cycle reentry",
           "authors": "Prashanth A, Bhardwaj A, Kadumuri R, Chavali S, Chalamcharla V.",
           "journal": "",
@@ -53409,6 +53619,30 @@
           "tier": 0
         },
         {
+          "title": "Telomere-to-telomere genome assembly of yellow-seeded rapeseed reveals BnaSCC1 regulates seed coat color and oil accumulation.",
+          "authors": "Hai-Jiang Liu, Kai-Jie Ye, Yi-Wen Xie, Yongheng Yuan, Yong-Chao Niu et al.",
+          "journal": "Cell reports",
+          "date": "2026-08-01",
+          "abstract": "Yellow-seeded rapeseed has higher oil content and seed quality than black-seeded varieties, but its genetic basis remains unclear. We report a telomere-to-telomere genome assembly of yellow-seeded rapeseed GH06 (981.18 Mb; contig N50, 56.93 Mb) generated with PacBio HiFi, Oxford Nanopore ultra-long reads, and Hi-C sequencing. The GH06_SWU assembly shows high completeness, accuracy, and continuity, with 110,096 annotated protein-coding genes. Using GH06_SWU, GWAS of seed coat color in 504 accessions identifies a seed coat color-associated BnaSCC1 on chromosome A10. CRISPR-Cas9 knockout of BnaSCC1 inhibits seed coat pigmentation and increases seed oil content (SOC) by 3.37 percentage points on average. Multi-omics analyses show that BnaSCC1 disruption is associated with reduced flavanol glycoside accumulation, elevated triacylglycerol levels, and increased oil body number. Haplotype analysis links BnaSCC1Hap2 with lighter seed coat color, higher oil and oleic acid contents, and lower erucic acid content, supporting its use in marker-assisted breeding.",
+          "url": "https://www.semanticscholar.org/paper/32dbb2960afdb6c4eb644be91cf702a75904cfd9",
+          "doi": "10.1016/j.celrep.2026.117765",
+          "pmid": "42551429",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "C",
+          "cited_by_count": 2,
+          "tldr": "Haplotype analysis links BnaSCC1Hap2 with lighter seed coat color, higher oil and oleic acid contents, and lower erucic acid content, supporting its use in marker-assisted breeding.",
+          "oa_status": "gold",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 1
+        },
+        {
           "id": "10.3390/ijms27156834",
           "title": "Extracellular Alpha-Satellite DNA in Human Plasma as a Candidate Biomarker for Bladder Cancer Detection: Preliminary Evidence Using Digital PCR.",
           "authors": [
@@ -56079,6 +56313,31 @@
           "tier": 0
         },
         {
+          "title": "High‐Contiguity Haplotype‐Resolved Genome Assembly of the Hexaploid Actinidia valvata Rootstock Sheds Light on Waterlogging Resistance Gene",
+          "authors": "Miao-Miao Lin, Zhi Li, C. Deng, Cong-Cong Li, Zhen-Zhen Zhang et al.",
+          "journal": "Plant Biotechnology Journal",
+          "date": "2026-05-29",
+          "abstract": "ABSTRACT Polyploidisation, creating redundant or diverged copies of the genome, is a major driving force in plant evolution, diversification and environmental adaptation, including for the kiwifruit genus (Actinidia Lindl.). We present a high‐contiguity, haplotype‐resolved genome assembly of the hexaploid Actinidia valvata rootstock cultivar ‘Zhongmikangzhen No. 2’ (ZK2), a novel rootstock and the first of its kind to receive Plant Variety Protection in China, exhibiting superior waterlogging tolerance. The assembly, ZK2, contains 174 chromosomes in 6 haplotypes (2n = 6x = 174), where > 82% of chromosomes per haplotype are telomere‐capped at one or both ends, including three haplotypes achieved with 100% telomeric representation. In total, 212 055 protein‐coding genes are predicted, or about 35 000 genes per haplotype on average. Our work on comparative genomics, including analyses of TE composition, collinearity, orthologs and phylogenies, strongly reveals an AABBBB subgenome structure derived from ancestral donors A. polygama (A1 and A2) and A. macrosperma (B1 to B4). Transcriptome analysis showed differential expressions between the homeologs under waterlogging stress, highlighting subgenome‐specific regulatory dynamics. A key example involves an ethylene‐response factor (ERF) gene: when the B1 copy of ERF was overexpressed in the kiwifruit transgenic lines, they illustrated an enhanced waterlogging resistance. In addition, this high‐quality haplotype‐resolved A. valvata genome assembly enables functional trait discovery, homeolog‐aware genome‐wide association studies, and targeted editing of beneficial alleles or homologous gene sets, supporting the breeding of resilient polyploid kiwifruit cultivars and rootstocks. This resource provides a foundation for future research in kiwifruit, particularly for rootstock‐mediated crop improvement.",
+          "url": "https://www.semanticscholar.org/paper/8af6174f2410aa93ac2fa1d8521a4b91b805830c",
+          "doi": "10.1111/pbi.70695",
+          "pmid": "42212613",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13398721/pdf/",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "C",
+          "cited_by_count": 2,
+          "tldr": "High‐contiguity, haplotype‐resolved genome assembly of the hexaploid Actinidia valvata rootstock cultivar ‘Zhongmikangzhen No. 2’ (ZK2), a novel rootstock and the first of its kind to receive Plant Variety Protection in China, exhibiting superior waterlogging tolerance is presented.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "id": "10.1038/s42003-026-10355-0",
           "title": "A haplotype-resolved nutmeg genome reveals XY sex chromosome evolution and enables molecular sexing.",
           "authors": [
@@ -56510,6 +56769,31 @@
           "is_fish": false,
           "tier": 0,
           "openalex_source_id": "S185455647"
+        },
+        {
+          "title": "A near telomere-to-telomere genome assembly of the Amur stickleback (Pungitius sinensis) reveals structural variation and parallel evolution of sticklebacks",
+          "authors": "Bao-Hua Chen, Dong-Ya Wu, Dan Yu, Quan-Yu Chen, Wei Dai et al.",
+          "journal": "Zoological Research",
+          "date": "2026-05-18",
+          "abstract": "Fish species in the genus Pungitius exhibit substantial diversity in morphology and behavior. These species have undergone parallel evolution with three-spined sticklebacks, producing convergent traits. Pungitius genomes have a complex evolutionary history with extensive chromosomal rearrangements and structural variations, which is divided into two main clades: the pungitius clade, predominantly found in North America and Europe, and the sinensis clade endemic to Northeast Asia. While a genome reference has been available for the pungitius clade (i.e., ninespine stickleback Pungitius pungitius), genomic data for the sinensis clade remains lacking, which limits the exploration of genetic changes underlying their morphological diversity, geographic and ecological adaptation, and parallel evolution with the three-spined stickleback (Gasterosteus aculeatus). Here, we present a high-quality genome assembly for Amur stickleback (Pungitius sinensis) from the sinensis clade, which represents the first near telomere-to-telomere stickleback genome assembly using PacBio high-fidelity, Oxford Nanopore Technology ultra-long, and Hi-C sequencing data. Comparative chromosome-scale analyses indicate adaptive introgression from G. aculeatus into P. sinensis, and reveal shared genomic regions with the three-spined stickleback associated with dorsal spine and pelvic morphology. This genome also provides novel insights into chromosome rearrangements among sticklebacks and reveals unique characteristics in the evolution of sex chromosome systems within Gasterosteidae. Together, these results highlight the parallel evolutionary mechanisms shaping the morphology and behavior of Pungitius and Gasterosteus, offering a valuable resource for advancing research in ecological adaptation and genome evolution.",
+          "url": "https://www.semanticscholar.org/paper/2f95bee9ecbfa2e460acbab68de567a3df083110",
+          "doi": "10.24272/j.issn.2095-8137.2025.395",
+          "pmid": "42339727",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://www.zoores.ac.cn/en/article/pdf/preview/10.24272/j.issn.2095-8137.2025.395.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "C",
+          "cited_by_count": 2,
+          "tldr": "A high-quality genome assembly for Amur stickleback (Pungitius sinensis) from the sinensis clade is presented, which represents the first near telomere-to-telomere stickleback genome assembly using PacBio high-fidelity, Oxford Nanopore Technology ultra-long, and Hi-C sequencing data.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
         },
         {
           "id": "10.64898/2026.05.15.725447",
@@ -92140,6 +92424,28 @@
           "tier": 0
         },
         {
+          "title": "Historical biogeography and population genetic structure of the giant gilded catfish (Brachyplatystoma rousseauxii): Expanding Humboldtian connectivity routes between the Orinoco and Amazon River basins.",
+          "authors": "Martínez JG, Sanchez-Bernal D, Hernández-Rangel S, Batista J, Caballero SJ, Farias IP, Hrbek T.",
+          "journal": "",
+          "date": "2026-12-14",
+          "abstract": "Understanding the evolutionary history of species within a geographic context is key to historical biogeography, as it reveals how geological and climatic changes shaped biodiversity. This is especially important in ecologically significant regions like the Amazon and Orinoco basins. Together, they host the world's greatest freshwater fish diversity (~3,500 species), sharing a common but not yet fully understood evolutionary history. The gilded catfish (Brachyplatystoma rousseauxii), an ancient species widely distributed as a metapopulation in the Neotropics, is an important model for studying past connectivity, divergence, and historical processes shaping fish diversity between these basins. This study analyzed the genetic structure, connectivity routes, and demographic history of B. rousseauxii using nuclear (microsatellite and ddRADseq) and mitochondrial DNA. Population structure analyses and coalescent models indicate that B. rousseauxii populations from the Orinoco and Amazon basins are genetically distinct, with no detectable current gene flow. However, our results support the occurrence of a possible secondary contact event after the divergence, with the Boa Vista population retaining the genetic signal of this process. The ancestral population split occurred at the Rupununi Portal around 2.54 Ma (ddRAD) or 1.31 Ma (mtDNA). Then, the species colonized the Branco and Orinoco Rivers ~1.90 Ma (ddRAD) or 0.6 Ma (mtDNA), rapidly expanding in the Orinoco (>1.3 or >0.29 Ma), while colonization of the Amazon from the Branco River was more recent (≤1.0 or ≤0.15 Ma). Population expansion signal was detected in the Orinoco (~0.20 Ma), whereas the Amazon remained stable. Our findings suggest that the rise of the Vaupés Arch in the Late Miocene does not explain the observed genetic divergence. Likewise, the Casiquiare Canal and Japurá-Guaviare headwaters are not connectivity routes between basins. Instead, the Rupununi Portal, including the recent capture of the Branco River by the Negro River, was the last point of connection and played a key role in shaping B. rousseauxii's distribution. These findings provide insights into Neotropical fish biogeography and the historical configuration of the Orinoco and Amazon basins.",
+          "url": "https://europepmc.org/article/MED/43185999",
+          "doi": "10.1371/journal.pone.0356301",
+          "pmid": "43185999",
+          "pmcid": "PMC13869158",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13869158?pdf=render",
+          "full_text_url": "https://doi.org/10.1371/journal.pone.0356301",
+          "source": "europepmc",
+          "track": "D",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Late Quaternary Evolution of the Southern Coastal Area of the Central Part of Java Island and Anthropocene Terrestrialisation of",
           "authors": "Setyawan WB.",
           "journal": "",
@@ -103522,6 +103828,33 @@
           "tier": 0
         },
         {
+          "id": "10.1016/j.celrep.2026.118484",
+          "title": "Conserved spinal neuronal classes differ in abundance and transcriptional state across fishes with divergent locomotor strategies.",
+          "authors": [
+            "Yun T",
+            "Lee CW",
+            "Kim T",
+            "Kim N",
+            "Park J",
+            "Lee JH",
+            "Park JY",
+            "Choi YH",
+            "Kim JK",
+            "Baek M"
+          ],
+          "journal": "Cell reports",
+          "date": "2026-12-15",
+          "doi": "10.1016/j.celrep.2026.118484",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43191688/",
+          "abstract": "",
+          "track": "E",
+          "source": "PubMed",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 1
+        },
+        {
           "title": "CYP2D6 genotype and phenotype associations with pain control in chronic pain patients treated with hydrocodone",
           "authors": "Alshahawey M, Cicali E, Myers R, Elwood E, Harris E, Chakraborty H, Dexter P, Peterson J, Skaar T, Johnson J, Cavallari L, McDonough C.",
           "journal": "",
@@ -112397,39 +112730,39 @@
     }
   },
   "stats": {
-    "total_count": 4238,
-    "new_this_week": 37,
+    "total_count": 4248,
+    "new_this_week": 38,
     "weekly_trend": [
       {
         "week": "2026-W45",
-        "count": 34
+        "count": 38
       },
       {
         "week": "2026-W46",
-        "count": 53
+        "count": 47
       },
       {
         "week": "2026-W47",
-        "count": 33
+        "count": 36
       },
       {
         "week": "2026-W48",
-        "count": 33
+        "count": 66
       },
       {
         "week": "2026-W49",
-        "count": 75
+        "count": 45
       },
       {
         "week": "2026-W50",
-        "count": 26
+        "count": 27
       }
     ],
     "tier_counts": {
-      "1": 582,
+      "1": 585,
       "2": 0,
       "3": 0,
-      "0": 3656
+      "0": 3663
     }
   }
 }
