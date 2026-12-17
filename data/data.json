@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:48:29Z",
+  "generated_at": "2026-12-17T12:33:35Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -11091,6 +11091,28 @@
           "tier": 0
         },
         {
+          "title": "The TaBBM-TaWRKY41 module affects starch synthesis and grain quality by regulating embryo and endosperm development in wheat",
+          "authors": "Li X, Wan Y, Wang H, Zhang Z, Wang D, Yuan M, Zhu F, Xie C, Zhang Q, Li X, Wu J, Xiao J, Wu J, Chen K, Chen Y.",
+          "journal": "",
+          "date": "2026-12-18",
+          "abstract": "",
+          "url": "",
+          "doi": "",
+          "pmid": "",
+          "pmcid": "PMC13876581",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "",
+          "full_text_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13876581/?tool=EBI",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "CRISPR-Cas tools for microbial surveillance in plant-based food systems: connecting rapid detection with upstream crop protection",
           "authors": "Zhang Y, Wang J, Wang F, Zhao X, Wei T, Zheng Q, Xu B, Naowarojna N, Zou Y, Fan H, Chen B.",
           "journal": "",
@@ -11110,6 +11132,27 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Integrating High-Throughput Phenotyping and GWAS Reveals the Dynamic Genetic Architecture of Drought Tolerance in Chrysanthemum.",
+          "authors": "Su J, Jia D, Zhang F, Wang S, Xiang Y, Wen S, Wan W, Hu R, Ding L, Wang L, Guan Z, Jiang J, Chen S, Chen F.",
+          "journal": "",
+          "date": "2026-12-16",
+          "abstract": "Drought stress is a complex and dynamic trait, and deciphering its temporal genetic architecture remains a major challenge in plant stress biology. The current gap between high-throughput phenomics and multi-omics impedes the discovery of key drought tolerance-responsive loci and genes. Here, we address this issue by integrating time-series high-throughput phenotyping with genomics and transcriptomics to dynamically monitor 104 chrysanthemum accessions via a multimodal imaging platform. The results pinpointed several core image-based traits (i-traits) as early-response biomarkers, in particular STBR and AriIdx, enabling accurate, non-destructive prediction of biomass and water content. Multi-locus GWAS (genome-wide association studies) identified 10 201 significant quantitative trait nucleotides (QTNs) and 936 QTN-by-environment interactions (QEIs) associated with drought-related traits. Integrating GWAS and weighted gene co-expression network analysis (WGCNA), we identified CmSHN1, a transcription factor belonging to the APETALA2/ethylene responsive factor (AP2/ERF) family, as a key drought response regulator that functions by upregulating CmLACS4 to promote cuticular wax deposition for water retention and activating CmCHS to enhance flavonoid biosynthesis for ROS scavenging. This study establishes a framework for dissecting the dynamic genetic architecture of complex horticultural crops, reveals a CmSHN1-mediated dual-pathway regulatory model that couples physical water retention with biochemical antioxidant defense, and provides valuable targets for drought tolerance breeding.",
+          "url": "https://europepmc.org/article/MED/43196171",
+          "doi": "10.1002/advs.79276",
+          "pmid": "43196171",
+          "pmcid": "PMC13875138",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13875138?pdf=render",
+          "full_text_url": "https://doi.org/10.1002/advs.79276",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
           "tier": 0
         },
         {
@@ -11173,6 +11216,33 @@
           "source": "europepmc",
           "track": "B",
           "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.1093/aob/mcaf263",
+          "title": "From bats to bees: changes in flower anthesis and nectar traits drive a pollination ecotype in dwarf Caryocar brasiliense (Caryocaraceae).",
+          "authors": [
+            "Ballarin CS",
+            "Lacerda-Barbosa PA",
+            "Moraes AP",
+            "Campos FG",
+            "Amorim FW"
+          ],
+          "journal": "Annals of botany",
+          "date": "2026-12-12",
+          "doi": "10.1093/aob/mcaf263",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41123511/",
+          "abstract": "",
+          "track": "B",
+          "source": "PubMed",
+          "is_oa": true,
+          "oa_status": "green",
+          "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863107/pdf/mcaf263.pdf",
+          "oa_pdf_source": "repository",
+          "openalex_source_id": "S2254258",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -45103,6 +45173,28 @@
           "tier": 0
         },
         {
+          "title": "Case Report: Neonatal lupus erythematosus in a very preterm infant presenting with congenital cutaneous defect",
+          "authors": "Li M, Luo L, Su M, Cheng Y.",
+          "journal": "",
+          "date": "2026-12-17",
+          "abstract": "",
+          "url": "",
+          "doi": "",
+          "pmid": "",
+          "pmcid": "PMC13873627",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "",
+          "full_text_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13873627/?tool=EBI",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Hallmarks of aging and anti-aging strategies: mechanisms and translational perspectives",
           "authors": "Mei T, Peng T, Zhao C, Huang Y, Liu Y, Gao M, Liu X.",
           "journal": "",
@@ -45147,6 +45239,29 @@
           "oa_status": "gold",
           "pdf_url": "https://www.mdpi.com/2079-7737/15/24/2362/pdf",
           "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "FastSD: A wraparound sparse dynamic programming approach for centromere monomeric decomposition",
+          "authors": "Thota I, Chaisson M.",
+          "journal": "",
+          "date": "2026-12-15",
+          "abstract": "Centromeric DNA has long been among the most challenging regions of the genome to analyze. Despite the sequence of these regions being important to mitosis and meiosis, centromeres tend to be highly repetitive and mutate rapidly, making de novo assembly and sequence level analyses difficult. Recent developments in long-read sequencing data and assembly algorithms fully resolve these centromeric sequences, but analysis of variation remains a hurdle. The complexity of centromeric variation may be simplified by first annotating the repeat decomposition: the order and segmentation of monomer sequences that form a centromeric sequence with respect to a canonical monomer library. The fidelity of the repeat decomposition to the original sequence is governed by the size of the monomer library. While original methods such as StringDecomposer were written to find decomposition using libraries with fewer than 100 monomers, the runtime scales by the total size of the library and centromeric sequence, leading to prohibitive runtimes for large monomer libraries.  Here, we address two computational challenges for high-fidelity centromere decomposition. We first developed a clustering approach to define representative monomer sets of increasing resolution from 200 to 10,000 monomers that may be used to annotate the monomer decomposition of additional centromeres. We then made FastSD, a decomposition approach using sparse wraparound dynamic programming to perform rapid centromeric repeat decomposition at scale. FastSD scales with the number of k-mer matches, and runs up to 736 times faster than comparable tools on the same input while maintaining similar accuracy. The refined monomer annotations are useful to reveal domain structure not readily visible in sequence-based self similarity plots. We used FastSD to annotate 49 centromeric sequences from diverse genomes to identify population stratification, finding that 89% of monomers are significantly enriched in at least one continental population. As the number of telomere-to-telomere genomes increases, we anticipate FastSD to be a critical tool for rapid and accurate analysis of centromeric variation.",
+          "url": "https://doi.org/10.64898/2026.12.09.772726",
+          "doi": "10.64898/2026.12.09.772726",
+          "pmid": "",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "",
+          "full_text_url": "https://doi.org/10.64898/2026.12.09.772726",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "oa_status": "green",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -45309,6 +45424,30 @@
           "source": "europepmc",
           "track": "C",
           "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Preferential recruitment of a metazoan retroelement to CENP-A chromatin",
+          "authors": "McDermott TL, Akella H, D’Souza D, Planeta BI, Mellone BG.",
+          "journal": "",
+          "date": "2026-12-11",
+          "abstract": "Across eukaryotes, diverse retroelements repeatedly accumulate at centromeres with markedly different DNA compositions. The mechanisms underlying this association remain poorly understood. Here we investigate the basis for the centromeric enrichment of the LINE-like retroelement G2/Jockey-3 in Drosophila melanogaster. We show that Jockey-3 ORF1 protein (ORF1p) promotes nuclear and centromeric localization of the endonuclease-reverse transcriptase ORF2p. A conserved ten-amino-acid motif within ORF1p is sufficient to confer nuclear localization and centromeric enrichment on ORF2p and a heterologous protein. ORF1p preferentially associates with chromatin containing the centromeric histone variant CENP-A, both within and outside centromeres. This recruitment can occur at centromeres assembled de novo on engineered DNA arrays, demonstrating that native centromeric DNA is not required. Together, these findings support recruitment to CENP-A chromatin as a potential explanation for the recurrent accumulation of distinct retroelement types at centromeres across diverse host lineages.",
+          "url": "https://doi.org/10.64898/2026.12.08.772265",
+          "doi": "10.64898/2026.12.08.772265",
+          "pmid": "",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/11/2026.12.08.772265.full.pdf",
+          "full_text_url": "https://doi.org/10.64898/2026.12.08.772265",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "oa_status": "green",
+          "oa_pdf_source": "repository",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -92661,6 +92800,50 @@
           "tier": 0
         },
         {
+          "title": "The genomic basis of evolutionary stasis in the 500-million-year-old red seaweed genus Ahnfeltia",
+          "authors": "Kim H, Dobson R, Choi S, Jo J, Cho C, Graf L, Bustamante D, Calderon M, Mansilla A, Hansen G, Skriptsova A, Nardelli A, Miller K, Konar B, Kwak J, Jeong C, Lee D, Farnsworth A, Valdes P, Lunt D, Kim D, Lee Y, Lhee D, Mrowicki R, Brodie J, Xiao S, Kim K, Saunders G, Maggs C, Saupe E, van Oosterhout C, Mock T, Yoon H.",
+          "journal": "",
+          "date": "2026-12-18",
+          "abstract": "",
+          "url": "",
+          "doi": "",
+          "pmid": "",
+          "pmcid": "PMC13876582",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "",
+          "full_text_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13876582/?tool=EBI",
+          "source": "europepmc",
+          "track": "D",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Taxonomy, phylogeny and ecology of Lithocarpus jingyunii (Fagaceae), a new species restricted to the Yuanjiang dry-hot valley, southwestern China",
+          "authors": "Wang Q, Li S, Yang F, Wang H, Wang H.",
+          "journal": "",
+          "date": "2026-12-17",
+          "abstract": "",
+          "url": "",
+          "doi": "",
+          "pmid": "",
+          "pmcid": "PMC13874311",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "",
+          "full_text_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13874311/?tool=EBI",
+          "source": "europepmc",
+          "track": "D",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Historical biogeography and population genetic structure of the giant gilded catfish (Brachyplatystoma rousseauxii): Expanding Humboldtian connectivity routes between the Orinoco and Amazon River basins.",
           "authors": "Martínez JG, Sanchez-Bernal D, Hernández-Rangel S, Batista J, Caballero SJ, Farias IP, Hrbek T.",
           "journal": "",
@@ -112967,16 +113150,16 @@
     }
   },
   "stats": {
-    "total_count": 4258,
-    "new_this_week": 45,
+    "total_count": 4266,
+    "new_this_week": 48,
     "weekly_trend": [
       {
         "week": "2026-W45",
-        "count": 38
+        "count": 44
       },
       {
         "week": "2026-W46",
-        "count": 47
+        "count": 41
       },
       {
         "week": "2026-W47",
@@ -112988,18 +113171,18 @@
       },
       {
         "week": "2026-W49",
-        "count": 45
+        "count": 43
       },
       {
         "week": "2026-W50",
-        "count": 32
+        "count": 33
       }
     ],
     "tier_counts": {
       "1": 586,
       "2": 0,
       "3": 0,
-      "0": 3672
+      "0": 3680
     }
   }
 }
