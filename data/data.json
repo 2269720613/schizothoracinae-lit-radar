@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:33:35Z",
+  "generated_at": "2026-12-18T12:08:58Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -11153,6 +11153,94 @@
           "cited_by_count": 0,
           "journal_h_index": null,
           "journal_citedness": null,
+          "tier": 0
+        },
+        {
+          "title": "Epistatic interaction of the genes Raw1 and Raw7 controls barb size and frequency in barley awn roughness.",
+          "authors": "Awais M, Jost M, Khan M, Pidon H, Jhingan S, Himmelbach A, Hoffie R, Hensel G, Kumlehn J, Rutten T, Melzer M, Reif JC, Mascher M, Stein N.",
+          "journal": "",
+          "date": "2026-12-16",
+          "abstract": "Awns of wild barley (Hordeum vulgare ssp. spontaneum L.) are rough by default due to silicified upward-oriented trichomes on the awn's epidermis, forming a ratcheted surface, which is advantageous for seed dispersal and burial. Cultivated barley, however, may carry smooth awns covered by smaller barbs or lacking barbs completely. The gene Raw1 on chromosome 5H is a major factor controlling barley awn roughness and was shown to encode a LONG AND BARBED AWN1 (LABA1) homolog. Here we report, by using quantitative analysis of the barb trait, map-based cloning and Cas9-mediated gene knock-out, a second gene Raw7, located on barley chromosome 7H, encoding a putative two-component response regulator. While Raw1 and Raw7 show complex epistatic interactions, with both loci contributing to barb size and density with different relative effects, we observe a predominant effect of Raw1 on barb density, whereas barb size depends on both loci. Our findings provide the foundation to study the selection and domestication history of the awn roughness trait in barley, and thus to dissect if awn roughness is providing an advantage in cultivated barley or if the trait persisted after domestication due to linkage drag.",
+          "url": "https://europepmc.org/article/MED/43197227",
+          "doi": "10.1007/s00122-026-05448-7",
+          "pmid": "43197227",
+          "pmcid": "PMC13877735",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13877735?pdf=render",
+          "full_text_url": "https://doi.org/10.1007/s00122-026-05448-7",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "The TaBBM-TaWRKY41 module affects starch synthesis and grain quality by regulating embryo and endosperm development in wheat.",
+          "authors": "Li X, Wan Y, Wang H, Zhang Z, Wang D, Yuan M, Zhu F, Xie C, Zhang Q, Li X, Wu J, Xiao J, Wu J, Chen K, Chen Y.",
+          "journal": "",
+          "date": "2026-12-16",
+          "abstract": "Grain size and weight are essential determinants of wheat yield that depend on precise developmental coordination between the embryo and endosperm. Through a genome-wide association study for yield-related traits in natural wheat populations, we identified a major locus governing grain size and mapped it to <i>TaBBM-B1</i>, an APETALA2/ETHYLENE RESPONSE FACTOR (AP2/ERF) transcription factor previously known primarily for initiating plant cell totipotency. Using single-cell and spatial transcriptomics, we revealed that unlike the typical embryo-restricted pattern of canonical BABY BOOMs (BBMs), <i>TaBBM-B1</i> expression extends to the embryo-endosperm interface. This spatial expansion indicates that in wheat, TaBBM-B1 functions not only in promoting embryo development but also in orchestrating coordinated seed development. Molecular characterization uncovered a hierarchical regulatory module in which the AT-hook factor TaAHL10-B1 directly activates <i>TaBBM-B1</i> transcription. TaBBM-B1 subsequently interacts physically with TaWRKY41-B1 to up-regulate <i>TacAGPS1a-A1</i>, a core starch biosynthesis enzyme, thereby driving nutrient accumulation in the endosperm. Natural polymorphisms in both the promoter and coding regions of TaBBM-B1 modulate this regulatory module and contribute to grain size variation across wheat accessions. Introgression of the favorable <i>TaBBM-B1</i> haplotype into small-grain varieties notably increased grain weight. These findings define a TaBBM-B1-TaWRKY41-B1 regulatory module that integrates embryonic growth with endosperm nutrient allocation to determine grain size, revealing an unexpected role for <i>TaBBM-B1</i> in wheat and providing a molecular framework for improving wheat yield.",
+          "url": "https://europepmc.org/article/MED/43197856",
+          "doi": "10.1126/sciadv.aei8333",
+          "pmid": "43197856",
+          "pmcid": "PMC13876581",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13876581?pdf=render",
+          "full_text_url": "https://doi.org/10.1126/sciadv.aei8333",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Evidence for Substantial Structural and Functional Similarity Between the Extra-Abdominal and Intra-Abdominal Liver in &lt;i&gt;Clarias gariepinus&lt;/i&gt;.",
+          "authors": "Niu Y, Li Y, Guo J, Qi R, Yu J, Sun Y, Guan S, Tang Y, Zhou C.",
+          "journal": "",
+          "date": "2026-12-15",
+          "abstract": "The African catfish (<i>Clarias gariepinus</i>), a commercially important aquaculture species, has a distinctive extra-abdominal liver that serves as a useful model for investigating organ development and functional specialization in fish. This study comprehensively assessed the structural and functional similarity of the extra-abdominal liver (LW), connecting tissue (LM), and intra-abdominal liver (L) through histochemical, physiological, biochemical, and transcriptomic analyses. Transcriptome sequencing showed that differentially expressed genes (DEGs) were predominantly enriched in major hepatic pathways, including metabolic processes and catalytic activity. Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) analyses further indicated that these DEGs were associated with typical hepatic functions. Alternative splicing analysis indicated potential regulatory differences in immune-related functions and fatty acid metabolism. Quantitative polymerase chain reaction (qPCR) validation revealed broadly consistent expression patterns for the selected DEGs, although not all genes reached statistical significance. Histochemical staining showed distinct gradients in glycogen and lipid distribution across the three regions, whereas physiological indicators-arginine, aspartate aminotransferase, alanine aminotransferase, superoxide dismutase, glutamine synthetase activity, albumin content, total bile acid content, total cholesterol content, triglyceride content, and glycogen content-showed no significant differences among groups. Overall, based on transcriptomic profiling, gene function characterization, histochemical observation, and physiological measurements, this study provides evidence supporting structural and functional similarity between the extra-abdominal and intra-abdominal liver of <i>Clarias gariepinus</i>, thereby improving the understanding of organ development and adaptive functional specialization in fish.",
+          "url": "https://europepmc.org/article/MED/43201507",
+          "doi": "10.1002/ece3.74725",
+          "pmid": "43201507",
+          "pmcid": "PMC13874585",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13874585?pdf=render",
+          "full_text_url": "https://doi.org/10.1002/ece3.74725",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Constructing ethnic brand identities: Discursive representations of appraisal attitudes in Xizang-related videos.",
+          "authors": "Du S, Cheong CYM.",
+          "journal": "",
+          "date": "2026-12-15",
+          "abstract": "Social media is vital for the promotion of ethnic tourism destinations. However, existing studies often overlook how evaluative language on short video platforms shapes destination brands and activates tourist motivation. To address this gap, this study investigates three research questions: (1) What tourism imaginaries does Xizang promote on Douyin? (2) How do evaluative resources construct these imaginaries? (3) In what ways are these imaginaries strategically branded to stimulate tourist motivation? The methodology applies a three-stage framework, which combines corpus-assisted semantic analysis (Baker et al., 2008; Partington et al., 2013), the Attitude subsystem of Appraisal Theory (Martin & White, 2005), and Travel Career Pattern theory (Pearce & Lee, 2005). The analysis of verbal content from 340 official promotional videos reveals ten distinct destination imaginaries, which range from natural beauty and cultural authenticity to spiritual depth. These imaginaries are associated with diverse travel motivations, and they reflect broader cross-cultural perceptions, national policies, and platform affordances. Theoretically, this study extends the Appraisal framework to ethnic tourism discourse on short video platforms. Practically, it offers insights for marketers to design motivationally effective promotional content.",
+          "url": "https://europepmc.org/article/MED/43191723",
+          "doi": "10.1371/journal.pone.0355215",
+          "pmid": "43191723",
+          "pmcid": "PMC13872830",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13872830?pdf=render",
+          "full_text_url": "https://doi.org/10.1371/journal.pone.0355215",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
           "tier": 0
         },
         {
@@ -92844,6 +92932,57 @@
           "tier": 0
         },
         {
+          "id": "10.1163/15685381-bja10283",
+          "title": "Distribution and contact zones of the three westernmost spur-thighed tortoise subspecies: mitochondrial DNA matches diverging Quaternary range dynamics",
+          "authors": [
+            "Andrea Mira‐Jover",
+            "Andrés Giménez",
+            "Roberto C. Rodríguez‐Caro",
+            "Uwe Fritz",
+            "Mohamed Jaouhar Semaha",
+            "Soumia Fahd",
+            "Eva Graciá"
+          ],
+          "journal": "Amphibia-Reptilia",
+          "date": "2026-12-17",
+          "doi": "10.1163/15685381-bja10283",
+          "url": "https://openalex.org/W7252738771",
+          "abstract": "The spur-thighed tortoise (Testudo graeca Linnaeus, 1758) is the most widely distributed Palearctic tortoise species. Prior studies have examined the phylogeography and range dynamics of T. graeca subspecies (genetic lineages) since the Last Glacial Maximum. However, knowledge for some subspecies remains incomplete. Here, we focus on three taxa from Morocco and Algeria with contrasting bioclimatic profiles: T. g. marokkensis (humid), T. g. graeca and T. g. whitei (both semiarid). We reveal broader distribution ranges than previously known, supporting the important role of geographic divides like the High Atlas, the Middle Atlas and the Moulouya River basin for phylogeography and taxonomic structure. Furthermore, we describe, for the first time, two secondary contact zones. One refers to T. g. graeca and T. g. marokkensis and is located in the foothills of the western Middle Atlas and the central High Atlas. The other, in the foothills of the eastern High Atlas, concerns T. g. marokkensis and T. g. whitei. Inferred past population size fluctuations and spatial patterns of genetic diversity and differentiation are consistent with previously suggested range dynamics since the Last Glacial Maximum, corresponding to a range shift in T. g. graeca, a range contraction in T. g. marokkensis and a range expansion in T. g. whitei. Our findings offer a deeper understanding of the distribution of the individual subspecies, particularly for the Central Atlas region. The Moroccan subspecies of T. graeca offer a valuable system for studying the impact of climate change on the distribution ranges and secondary contact zones of taxa with different environmental requirements.",
+          "track": "D",
+          "source": "OpenAlex",
+          "openalex_source_id": "S202303835",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": false,
+          "oa_status": "closed",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "The genomic basis of evolutionary stasis in the 500-million-year-old red seaweed genus &lt;i&gt;Ahnfeltia&lt;/i&gt;.",
+          "authors": "Kim H, Dobson R, Choi SW, Jo J, Cho CH, Graf L, Bustamante DE, Calderon MS, Mansilla A, Hansen GI, Skriptsova AV, Nardelli A, Miller KA, Konar B, Kwak JH, Jeong C, Lee D, Farnsworth A, Valdes P, Lunt DJ, Kim D, Lee Y, Lhee D, Mrowicki RJ, Brodie J, Xiao S, Kim KH, Saunders GW, Maggs CA, Saupe E, van Oosterhout C, Mock T, Yoon HS.",
+          "journal": "",
+          "date": "2026-12-16",
+          "abstract": "The red seaweed genus <i>Ahnfeltia</i> is an ancient lineage that has persisted for more than 500 Ma with remarkably limited diversification despite a global distribution in cold-temperate intertidal habitats. Compared to the highly diverse sister lineage, Rhodymeniophycidae, <i>Ahnfeltia</i> provides a unique system for investigating long-term evolutionary persistence in marine macroalgae. Here, we generated chromosome-scale genomes from five populations across three species and combined population genomics with paleogeographic niche modelling. Our results reveal remarkable genomic conservation, strong geographic isolation with limited gene flow, high homozygosity, and evidence of purifying selection. Niche projections suggest long-term presence and connectivity of suitable cold-temperate habitats. These findings suggest that <i>Ahnfeltia</i>'s persistence and limited diversification are linked to genomic constraints and stable ecological niches over geological timescales. This study provides insights into the genomic basis of evolutionary stasis in ancient marine lineages and highlights potential vulnerability to ongoing climate change affecting cold-water coastal ecosystems.",
+          "url": "https://europepmc.org/article/MED/43197858",
+          "doi": "10.1126/sciadv.aej1796",
+          "pmid": "43197858",
+          "pmcid": "PMC13876582",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13876582?pdf=render",
+          "full_text_url": "https://doi.org/10.1126/sciadv.aej1796",
+          "source": "europepmc",
+          "track": "D",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Historical biogeography and population genetic structure of the giant gilded catfish (Brachyplatystoma rousseauxii): Expanding Humboldtian connectivity routes between the Orinoco and Amazon River basins.",
           "authors": "Martínez JG, Sanchez-Bernal D, Hernández-Rangel S, Batista J, Caballero SJ, Farias IP, Hrbek T.",
           "journal": "",
@@ -92884,6 +93023,28 @@
           "cited_by_count": 0,
           "oa_status": "green",
           "oa_pdf_source": "repository",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Early multisource ancestry formation in the Himalayas revealed by ancient genomes from Ladakh.",
+          "authors": "Rai N, Ahlawat B, Dwivedi A, Konar S, Gupta S, Urban Aragon JA, Bandyopadhyay E, Witonsky D, Rajpal R, Garg P, Rashmi, Kumar S, Vuppulury C, Kumar P, Agrawal S, Spalzin S, Thsangspa TL, Raghavan M.",
+          "journal": "",
+          "date": "2026-12-11",
+          "abstract": "The Himalayas have long been a crossroads of human movements, yet the demographic processes underlying these interactions remain poorly understood. We present genome-wide data from seven ancient individuals from Ladakh in the trans-Himalayas, spanning ∼532 CE to the 19th century CE. Individuals dating to the mid-first millennium CE exhibit heterogeneous ancestry profiles derived from sources related to South Asian, Tibetan, and Inner Asian populations. Admixture date estimates of ∼2000 to 2700 years before present are compatible with the formation of one such admixed ancestry profile during the Iron Age. Among these, the South Asian component provides early evidence of ancestry associated with northern South Asian populations in high-altitude Ladakh, establishing its presence in the region by the mid-first millennium CE and extending its known past geographic range. In contrast, a later individual aligns with a previously described northern Himalayan genetic cline, consistent with long-standing population structure or subsequent restructuring. Together, our findings establish the Himalayas as an early and enduring interface of population interaction.",
+          "url": "https://europepmc.org/article/MED/43171488",
+          "doi": "10.1126/sciadv.aeh9008",
+          "pmid": "43171488",
+          "pmcid": "PMC13880734",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13880734?pdf=render",
+          "full_text_url": "https://doi.org/10.1126/sciadv.aeh9008",
+          "source": "europepmc",
+          "track": "D",
+          "cited_by_count": 0,
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -104248,6 +104409,32 @@
           "tier": 0
         },
         {
+          "id": "10.1111/jfb.70773",
+          "title": "Sometimes a mitochondrial phylogeny is not all that bad: An example from sturgeons (Acipenseriformes: Acipenseridae)",
+          "authors": [
+            "Matthew A. Campbell",
+            "Casey B. Dillman",
+            "Eric J. Hilton",
+            "Andrea Drauch Schreier"
+          ],
+          "journal": "Journal of Fish Biology",
+          "date": "2026-12-17",
+          "doi": "10.1111/jfb.70773",
+          "url": "https://openalex.org/W7252695145",
+          "abstract": "All sturgeons (Acipenseridae) are of profound conservation concern; yet their evolutionary relationships remain unresolved. In part this is because polyploidy complicates molecular phylogenetic analyses of sturgeons. We compare outcomes from mitochondrial genomes and a previously published 30‐gene nuclear dataset that has featured prominently in sturgeon molecular phylogenetics. On the resultant topologies, we model whole‐genome duplication (WGD) events. Our results reveal striking topological differences between genomic compartments. The mitochondrial genome topology supports two WGDs within Acipenseridae and aligns with anatomical evidence, including strongly supporting the monophyly of Acipenseridae (bootstrap support of 100%) and a close relationship between Acipenser stellatus and Pseudoscaphirhynchus. Conversely, the nuclear gene topology supports four WGD events and yields weak support for the monophyly of Acipenseridae (bootstrap support of 61%). Differences in species‐level and higher level relationships may likely stem from sparse taxon sampling in the nuclear dataset and conflicting ortholog assignments. Applying the parsimonious assumption that WGDs are rare evolutionary events, and considering anatomical evidence, the mitochondrial genome topology is preferred over the conflicting nuclear framework. These results emphasize the need for new phylogenomic datasets from sturgeons that directly address polyploidy through ohnolog‐inclusive phylogenomics.",
+          "track": "E",
+          "source": "OpenAlex",
+          "openalex_source_id": "S9351502",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
+        {
           "id": "10.1016/j.celrep.2026.118484",
           "title": "Conserved spinal neuronal classes differ in abundance and transcriptional state across fishes with divergent locomotor strategies.",
           "authors": [
@@ -113150,20 +113337,20 @@
     }
   },
   "stats": {
-    "total_count": 4266,
-    "new_this_week": 48,
+    "total_count": 4274,
+    "new_this_week": 49,
     "weekly_trend": [
       {
         "week": "2026-W45",
-        "count": 44
+        "count": 42
       },
       {
         "week": "2026-W46",
-        "count": 41
+        "count": 38
       },
       {
         "week": "2026-W47",
-        "count": 36
+        "count": 38
       },
       {
         "week": "2026-W48",
@@ -113171,18 +113358,18 @@
       },
       {
         "week": "2026-W49",
-        "count": 43
+        "count": 44
       },
       {
         "week": "2026-W50",
-        "count": 33
+        "count": 36
       }
     ],
     "tier_counts": {
       "1": 586,
       "2": 0,
       "3": 0,
-      "0": 3680
+      "0": 3688
     }
   }
 }
