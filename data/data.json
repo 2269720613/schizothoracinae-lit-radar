@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:08:58Z",
+  "generated_at": "2026-12-19T11:37:14Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -11111,6 +11111,30 @@
           "journal_citedness": null,
           "is_fish": false,
           "tier": 0
+        },
+        {
+          "id": "10.1093/sysbio/syag099",
+          "title": "Combining scalable summary statistics with targeted full-likelihood inference disentangles reticulate evolution in dwarf chameleons (Bradypodion).",
+          "authors": [
+            "Main DC",
+            "van Vuuren BJ",
+            "Geneva AJ",
+            "Tolley KA"
+          ],
+          "journal": "Systematic biology",
+          "date": "2026-12-18",
+          "doi": "10.1093/sysbio/syag099",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210270/",
+          "abstract": "",
+          "track": "B",
+          "source": "PubMed",
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "openalex_source_id": "S65478581",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 1
         },
         {
           "title": "CRISPR-Cas tools for microbial surveillance in plant-based food systems: connecting rapid detection with upstream crop protection",
@@ -45255,6 +45279,61 @@
           "openalex_source_id": "S4306525036",
           "source_type": "repository",
           "source_is_core": false,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.1073/pnas.2602665123",
+          "title": "Single-stranded and noncanonical DNA formation in human and other ape cells with telomere-to-telomere genomes",
+          "authors": [
+            "Jacob P. Sieg",
+            "Huiqing Zeng",
+            "Hana Pálová",
+            "Linnéa Smeds",
+            "Saswat K. Mohanty",
+            "Angelika Lahnsteiner",
+            "Francesca Chiaromonte",
+            "Kateryna D. Makova"
+          ],
+          "journal": "Proceedings of the National Academy of Sciences",
+          "date": "2026-12-18",
+          "doi": "10.1073/pnas.2602665123",
+          "url": "https://openalex.org/W4415908850",
+          "abstract": "Noncanonical (non-B) DNA secondary structures, such as G-quadruplexes, Z-DNA, cruciforms, and triplex DNA, are mutation hotspots and genome regulators that contribute to evolution and disease. Yet they remain undercharacterized in live cells. Here, we exploited the fact that many non-B DNA structures form single-stranded DNA (ssDNA). Using permanganate/S1 footprinting across 15 cell lines, we generated and analyzed ssDNA profiles for human and six nonhuman ape telomere-to-telomere (T2T) genomes. Our analyses revealed three major findings. First, Hidden Markov Models applied to our multispecies ssDNA data demonstrated that approximately 11% of ape genomes exist in a state with a high ssDNA level that is conserved across species. These conserved ssDNA loci correspond to genomic domains with specific functions—e.g., replication, transcription, and recombination—each enriched in distinct non-B DNA types. This finding implicates non-B DNA conformations in the regulation of these fundamental genomic processes. Second, in human embryonic and cancer cells, ssDNA was decreased at promoters and enhancers but increased at transposable elements, indicating altered structural regulation during development and cancer. Third, elevated ssDNA levels were found at satellite arrays (ribosomal DNA, centromeres, HSat3, and multiple species-specific satellites), which vary widely among species and were unresolved prior to T2T assemblies. ssDNA was enriched at many satellite arrays, and we confirmed non-B DNA formation using orthogonal biophysical methods for select arrays. Thus, non-B DNA can contribute to satellite expansion and function. Taken together, our ssDNA analyses across ape T2T genomes uncovered conserved and species-specific DNA structural dynamics central to genome regulation.",
+          "track": "C",
+          "source": "OpenAlex",
+          "openalex_source_id": "S125754415",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2025/11/04/2025.11.03.686349.full.pdf",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 1
+        },
+        {
+          "title": "Parallel pathways evict distinct RNAs from mitotic chromosomes to enable chromosome individualization",
+          "authors": "Watanabe R, Alimenti K, Blower MD.",
+          "journal": "",
+          "date": "2026-12-18",
+          "abstract": "During mitosis chromosomes are condensed and restructured to promote accurate segregation to daughter cells. Mitotic chromosome restructuring includes the removal of nascent transcripts and lncRNAs from chromatin. Previous work demonstrated that prophase removal of cohesin from chromosome arms is critical for nascent transcript removal while phosphorylation of SAF-A/HNRNPU is critical for lncRNA dissociation from chromatin. However, whether these pathways operate as one mechanism or independently remains unknown. Here we use a series of genetically engineered cell lines to interrogate the relationship of mitotic RNA removal pathways. We show that removal of nascent RNA and lncRNAs from chromatin are genetically separable and the phenotypes of double mutants are additive. Additionally, we find that artificial tethering of RNA to mitotic chromosomes phenocopies the loss of both RNA removal pathways and leads to mislocalization of CENP-E, Aurora-B, and increased chromosome missegregation. Finally, we show that artificial RNA tethering to mitotic chromosomes can substitute for loss of Ki67 localization and rescue chromosome individualization. Collectively, our results show that cells possess multiple pathways to remove RNA from mitotic chromatin, which promotes normal centromere/kinetochore function and chromosome individualization.",
+          "url": "https://doi.org/10.64898/2026.12.17.774866",
+          "doi": "10.64898/2026.12.17.774866",
+          "pmid": "",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "",
+          "full_text_url": "https://doi.org/10.64898/2026.12.17.774866",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "oa_status": "green",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -92910,6 +92989,38 @@
           "tier": 0
         },
         {
+          "id": "10.1038/s42003-026-11507-y",
+          "title": "Diploid and polyploid contributions to angiosperm species diversification on the Qinghai–Xizang (Tibet) Plateau",
+          "authors": [
+            "Guangyan Wang",
+            "Zhili Zhou",
+            "Qian Chen",
+            "Ya Jun Yang",
+            "Lina Zheng",
+            "Chunyan Liu",
+            "Caspar C. C. Chater",
+            "Xudong Sun",
+            "Yongping Yang",
+            "Yuan‐Wen Duan"
+          ],
+          "journal": "Communications Biology",
+          "date": "2026-12-18",
+          "doi": "10.1038/s42003-026-11507-y",
+          "url": "https://openalex.org/W7252862210",
+          "abstract": "Mountain biodiversity on the Qinghai–Xizang (Tibet) Plateau is driven by interactions of geological uplift, climate change, and biological traits. Although polyploid frequency is relatively low here, its role in species diversification remains unclear. We integrate data from 836 diploid and 318 polyploid species to reveal history and key drivers of plant species diversification in this region. Results show stable diversification rates from the early Cretaceous to late Oligocene, followed by a substantial increase from the early Miocene to Holocene. Two rate shifts occurred at 23.18 Ma (Delphinieae) and 10.44 Ma (Bromeae and Triticeae, 82.76% polyploidy), which were associated with Neogene cooling, orogeny, and monsoon evolution. Diploidy, the herbaceous life form trait, and zygomorphy promote diversification. Diploid–driven diversification in Ranunculanae has been enhanced by herbaceous life form and zygomorphy traits, whereas polyploid–driven diversification in Asteranae has likely been amplified by the Cretaceous Terrestrial Revolution and Cretaceous–Paleogene extinction as well as the herbaceous life form trait. The results from this study suggest that angiosperm diversification on this Plateau has been driven by trait–related effects along with tectonic activity and climate change, providing insights into biodiversity formation in a mountain ecosystem.",
+          "track": "D",
+          "source": "OpenAlex",
+          "openalex_source_id": "S4210225776",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": true,
+          "oa_status": "gold",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Taxonomy, phylogeny and ecology of Lithocarpus jingyunii (Fagaceae), a new species restricted to the Yuanjiang dry-hot valley, southwestern China",
           "authors": "Wang Q, Li S, Yang F, Wang H, Wang H.",
           "journal": "",
@@ -104435,6 +104546,30 @@
           "tier": 0
         },
         {
+          "title": "Sometimes a mitochondrial phylogeny is not all that bad: An example from sturgeons (Acipenseriformes: Acipenseridae).",
+          "authors": "Campbell MA, Dillman CB, Hilton EJ, Schreier AD.",
+          "journal": "",
+          "date": "2026-12-17",
+          "abstract": "All sturgeons (Acipenseridae) are of profound conservation concern; yet their evolutionary relationships remain unresolved. In part this is because polyploidy complicates molecular phylogenetic analyses of sturgeons. We compare outcomes from mitochondrial genomes and a previously published 30-gene nuclear dataset that has featured prominently in sturgeon molecular phylogenetics. On the resultant topologies, we model whole-genome duplication (WGD) events. Our results reveal striking topological differences between genomic compartments. The mitochondrial genome topology supports two WGDs within Acipenseridae and aligns with anatomical evidence, including strongly supporting the monophyly of Acipenseridae (bootstrap support of 100%) and a close relationship between Acipenser stellatus and Pseudoscaphirhynchus. Conversely, the nuclear gene topology supports four WGD events and yields weak support for the monophyly of Acipenseridae (bootstrap support of 61%). Differences in species-level and higher level relationships may likely stem from sparse taxon sampling in the nuclear dataset and conflicting ortholog assignments. Applying the parsimonious assumption that WGDs are rare evolutionary events, and considering anatomical evidence, the mitochondrial genome topology is preferred over the conflicting nuclear framework. These results emphasize the need for new phylogenomic datasets from sturgeons that directly address polyploidy through ohnolog-inclusive phylogenomics.",
+          "url": "https://europepmc.org/article/MED/43205902",
+          "doi": "10.1111/jfb.70773",
+          "pmid": "43205902",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jfb.70773",
+          "full_text_url": "https://doi.org/10.1111/jfb.70773",
+          "source": "europepmc",
+          "track": "E",
+          "cited_by_count": 0,
+          "oa_status": "hybrid",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
+        {
           "id": "10.1016/j.celrep.2026.118484",
           "title": "Conserved spinal neuronal classes differ in abundance and transcriptional state across fishes with divergent locomotor strategies.",
           "authors": [
@@ -113337,39 +113472,39 @@
     }
   },
   "stats": {
-    "total_count": 4274,
-    "new_this_week": 49,
+    "total_count": 4279,
+    "new_this_week": 45,
     "weekly_trend": [
       {
         "week": "2026-W45",
-        "count": 42
+        "count": 48
       },
       {
         "week": "2026-W46",
-        "count": 38
+        "count": 41
       },
       {
         "week": "2026-W47",
-        "count": 38
+        "count": 33
       },
       {
         "week": "2026-W48",
-        "count": 66
+        "count": 63
       },
       {
         "week": "2026-W49",
-        "count": 44
+        "count": 47
       },
       {
         "week": "2026-W50",
-        "count": 36
+        "count": 34
       }
     ],
     "tier_counts": {
-      "1": 586,
+      "1": 588,
       "2": 0,
       "3": 0,
-      "0": 3688
+      "0": 3691
     }
   }
 }
