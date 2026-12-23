@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:38:39Z",
+  "generated_at": "2026-12-23T13:16:06Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -10,6 +10,28 @@
         "Schizopygopsis"
       ],
       "papers": [
+        {
+          "title": "The relationship between Neoechinorhynchus rutili and body size of Capoeta barroisi from Menzelet Dam Lake (Kahramanmaras, Türkiye)",
+          "authors": "Özcan M, İspir Ü.",
+          "journal": "",
+          "date": "2026-12-22",
+          "abstract": "",
+          "url": "",
+          "doi": "",
+          "pmid": "",
+          "pmcid": "PMC13890326",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "",
+          "full_text_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13890326/?tool=EBI",
+          "source": "europepmc",
+          "track": "A",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
         {
           "id": "10.1016/j.ecoenv.2026.121189",
           "title": "Decoding acute nitrite toxicity in Schizopygopsis younghusbandi via computer vision and multi-omics: From branchial barrier disruption to microbial succession.",
@@ -38,6 +60,30 @@
           "track": "A",
           "source": "PubMed",
           "is_oa": true,
+          "oa_status": "gold",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0,
+          "openalex_source_id": "S13733787"
+        },
+        {
+          "title": "Decoding acute nitrite toxicity in Schizopygopsis younghusbandi via computer vision and multi-omics: From branchial barrier disruption to microbial succession.",
+          "authors": "Duan Y, Zhou Y, Chen X, Peng M, Liao R, Ban W, Liu X, Yang R, Chen C, Tan Y, Huang Z, Yuan D, Lei L, Liu H, Zhou C.",
+          "journal": "",
+          "date": "2026-12-21",
+          "abstract": "Nitrite is a common environmental pollutant in aquaculture, and its effects are of particular concern for fish inhabiting the Qinghai-Tibetan Plateau. This study evaluated the behavioral, branchial histomorphological, biochemical, transcriptomic, and gill mucosal microbial responses of the Tibetan endemic fish Schizopygopsis younghusbandi under acute nitrite exposure (CO: 0 mg/L, NL: 2 mg/L NO<sub>2</sub><sup>-</sup>, and NH: 5 mg/L NO<sub>2</sub><sup>-</sup>). Fish detections in the NL group were temporarily concentrated near the bottom at 48-60 h, whereas mean surface-zone occupancy in the NH group peaked at 96 h. Histopathological and TUNEL analyses revealed concentration-dependent branchial lesions, characterized by lamellar edema, epithelial lifting, and increased cell apoptosis. Low-nitrite exposure elevated antioxidant enzyme activities (SOD, CAT, GSH-Px), whereas these enzymatic responses were less pronounced in the NH group, accompanied by malondialdehyde accumulation and suppressed NA<sup>+</sup>/K<sup>+</sup>-ATPase activity. Transcriptomic profiling indicated that nitrite exposure downregulated genes associated with the steroid and glycosphingolipid biosynthesis pathways, together with altered expression of genes involved in calcium signaling and pattern recognition receptor pathways (NOD-like and RIG-I-like receptors). Concurrently, nitrite exposure reduced gill mucosal microbial diversity, marked by reduced relative abundances of Cetobacterium and Aurantimicrobium and enrichment of potentially opportunistic taxa, such as Limnohabitans, whose relative abundance was positively correlated with the expression of the pro-inflammatory chemokine il8. Core interaction network analysis highlighted potential associations linking host genes associated with proteolysis and hemostasis (ctrl, par1, fa7) with candidate bacterial hubs (Pseudobdellovibrio, Deinococcus). These findings elucidates the responses of its branchial structural and mucosal barriers to chemical stress, providing toxicological insights for water quality risk assessment and the conservation of highland schizothoracine fishes.",
+          "url": "https://europepmc.org/article/MED/43223115",
+          "doi": "10.1016/j.ecoenv.2026.121189",
+          "pmid": "43223115",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "",
+          "full_text_url": "https://doi.org/10.1016/j.ecoenv.2026.121189",
+          "source": "europepmc",
+          "track": "A",
+          "cited_by_count": 0,
           "oa_status": "gold",
           "journal_h_index": null,
           "journal_citedness": null,
@@ -11090,7 +11136,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 1
+          "tier": 1,
+          "openalex_source_id": "S96989847"
         },
         {
           "id": "10.1016/j.biotechadv.2026.109077",
@@ -11186,7 +11233,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S10195028"
         },
         {
           "title": "The TaBBM-TaWRKY41 module affects starch synthesis and grain quality by regulating embryo and endosperm development in wheat",
@@ -45423,6 +45471,59 @@
           "openalex_source_id": "S4306525036",
           "source_type": "repository",
           "source_is_core": false,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.3389/fpls.2026.2014485",
+          "title": "Structural pangenomics of the African and Asian rice starchome reveals lineage-differential divergence at starch degradation and debranching enzyme loci",
+          "authors": [
+            "Muyiwa Seyi Adegbaju",
+            "Malizukiswe Vincent Vacu",
+            "Rebecca Miralrio",
+            "Sway Issifou",
+            "Temitayo Omosebi",
+            "André O. Hudson",
+            "Bolaji N. Thomas"
+          ],
+          "journal": "Frontiers in Plant Science",
+          "date": "2026-12-22",
+          "doi": "10.3389/fpls.2026.2014485",
+          "url": "https://openalex.org/W7254003545",
+          "abstract": "Oryza glaberrima, Africa’s independently domesticated cultivated rice, consistently exhibits higher amylose content than its Asian counterpart Oryza sativa, yet the evolutionary basis of this starch compositional divergence remains unresolved. Progress has been constrained by comparative approaches based on a single reference genome, which underrepresent structural variation and gene-content diversity within African rice germplasm. Here, we constructed a dual-anchored structural pangenome from 24 high-quality genomes spanning domesticated and wild African and Asian rice lineages, including representatives of both progenitor species, calibrated using the outgroup Oryza brachyantha. Applying five complementary analytical frameworks to a curated panel of 63 starch metabolism genes, we identified two principal candidate loci. LSF1, encoding a phosphoglucan phosphatase involved in starch granule degradation, was the sole locus exhibiting starchome-wide significant structural divergence between the two lineages, driven by a 56 bp intronic insertion present across all sampled Oryza rufipogon genomes and most O. sativa accessions but absent from O. glaberrima and its wild progenitor O. barthii, consistent with lineage-level divergence predating domestication. PUL, encoding the sole chloroplastic pullulanase-type debranching enzyme, exhibited the strongest lineage-differential coding-sequence constraint signal in the starchome, with positively selected residues at the codon level mapping to the GH13 catalytic domain. Both loci showed statistically significant lineage-differential centromere proximity, representing a genuine difference in local chromosomal context at precisely the positions showing the strongest evolutionary signals. Beyond these principal candidates, starch debranching, degradation, and granule-associated metabolic genes were recurrently highlighted across coding-sequence evolution, promoter divergence, and population-genetic diversity analyses, indicating that starchome differentiation extends beyond a single locus or evolutionary mechanism. Cross-method evidence synthesis using a random forest classifier detected no significant predictive relationship among the analytical frameworks (LOOCV AUC = 0.376; permutation p=0.686), a negative result consistent with the limited statistical power at n=59 loci with seven positive cases. Together, these findings identify LSF1 and PUL as priority candidates for future functional investigation and support the hypothesis that evolutionary divergence within starch degradation and debranching pathways may have contributed to starch compositional differences between African and Asian rice. This study provides a lineage-scale structural pangenomic framework for investigating the evolutionary basis of grain-quality variation across the genus Oryza.",
+          "track": "C",
+          "source": "OpenAlex",
+          "openalex_source_id": "S2493613807",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": true,
+          "oa_status": "gold",
+          "pdf_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2014485/pdf",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Metabolic reprogramming in glioma temozolomide resistance: a bibliometric analysis",
+          "authors": "Huang Q, Xin Y, Lan Y, Xie Z, He X, Chen Z.",
+          "journal": "",
+          "date": "2026-12-22",
+          "abstract": "",
+          "url": "",
+          "doi": "",
+          "pmid": "",
+          "pmcid": "PMC13889810",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "",
+          "full_text_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13889810/?tool=EBI",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -93647,6 +93748,30 @@
           "tier": 0
         },
         {
+          "title": "Extensive coastal uplift associated with the 2024 Noto Peninsula earthquake (Mw 7.5) based on comprehensive field survey using a sessile organism: ground truth for space-geodetic estimate and implication for long-term tectonic uplift",
+          "authors": "Ryou Tateishi, H. Kaneda, K. Yasue, T. Ishiyama, N. Matta et al.",
+          "journal": "Progress in Earth and Planetary Science",
+          "date": "2026-12-01",
+          "abstract": "The Mw 7.5 Noto Peninsula earthquake of January 1, 2024, caused widespread coseismic uplift along the northern coast of the Noto Peninsula, central Japan. To define the amounts of uplift, we conducted a comprehensive field survey at 94 sites using the vertical separation between the upper limits of the dead and live assemblages of the calcareous alga Corallina pilulifera. There are two distinct peaks in the spatial distribution of the amounts of coastal uplift: a broad eastern maximum of 2.89 ± 0.23 m around Nagahashi and a sharp western maximum of 5.46 ± 0.11 m around Cape Saruyama. Additionally, our field measurements indicated that estimates from SAR-based pixel offset analyses consistently underestimate the coastal uplift by more than 1 m in places, most likely as a result of spatial smoothing and matching window size. Furthermore, a comparison with the late Pleistocene marine terraces indicates that the long-term uplift pattern cannot be explained by a simple repetition of the 2024-type earthquake, suggesting more complex uplift and fault-rupture histories. These findings demonstrate the continuing importance of field-based mapping in earthquake and crustal deformation studies. Coastal uplift along the Noto Peninsula reaches 5.46 plus or minus 0.11 meters near Wajima and 2.89 plus or minus 0.23 meters near Suzu. Uplift is measured as the height difference between bleached and living Corallina algae; a photograph shows a 1.6-meter difference. The projected uplift profile peaks above 5 meters near Wajima and reaches a smaller peak near Suzu.",
+          "url": "https://www.semanticscholar.org/paper/dc124e8cf254036a788e69e178693bb5616473d9",
+          "doi": "10.1186/s40645-026-00869-w",
+          "pmid": "",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "D",
+          "cited_by_count": 0,
+          "tldr": "",
+          "oa_status": "gold",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Spatial Synchronization and Determinants of Multidimensional Biodiversity and Endemism Across Multiple Taxa in China.",
           "authors": "Liao Z, Hao B, Xiao Q, Chi Z, Guo Z, Hu Y, Qiao G, Chen Y, Wei F, Fan H.",
           "journal": "",
@@ -114161,39 +114286,39 @@
     }
   },
   "stats": {
-    "total_count": 4296,
-    "new_this_week": 40,
+    "total_count": 4301,
+    "new_this_week": 38,
     "weekly_trend": [
       {
         "week": "2026-W46",
-        "count": 53
+        "count": 47
       },
       {
         "week": "2026-W47",
-        "count": 33
+        "count": 36
       },
       {
         "week": "2026-W48",
-        "count": 34
+        "count": 70
       },
       {
         "week": "2026-W49",
-        "count": 79
+        "count": 46
       },
       {
         "week": "2026-W50",
-        "count": 41
+        "count": 40
       },
       {
         "week": "2026-W51",
-        "count": 29
+        "count": 27
       }
     ],
     "tier_counts": {
       "1": 588,
       "2": 0,
       "3": 0,
-      "0": 3708
+      "0": 3713
     }
   }
 }
