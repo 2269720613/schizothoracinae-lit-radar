@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:16:06Z",
+  "generated_at": "2026-12-24T13:26:29Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -11212,6 +11212,27 @@
           "tier": 0
         },
         {
+          "title": "Light-mediated development and stress adaptation in turfgrasses: photomorphogenesis, defoliation, and hormonal crosstalk",
+          "authors": "Yun F, Bai X, Ran F.",
+          "journal": "",
+          "date": "2026-12-23",
+          "abstract": "",
+          "url": "",
+          "doi": "",
+          "pmid": "",
+          "pmcid": "PMC13894193",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "",
+          "full_text_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13894193/?tool=EBI",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "tier": 0
+        },
+        {
           "id": "10.1093/gbe/evag317",
           "title": "Disentangling complex evolutionary histories with historical DNA. A case study on the phylogenomics of Hyles Hübner and Rhodafra Rothschild & Jordan (Lepidoptera: Sphingidae).",
           "authors": [
@@ -11235,6 +11256,28 @@
           "is_fish": false,
           "tier": 0,
           "openalex_source_id": "S10195028"
+        },
+        {
+          "title": "Overcoming breast cancer drug resistance and metastasis: mechanisms and emerging therapeutic strategies.",
+          "authors": "Shichkin VP, Milković L, Javrushyan H, Aydinlik S, Pourianazar NT, Morva A, Douni E, Mitrović A, Ciribilli Y, Jesenko T, Vo TH, Trnkova L, Dietis N, Fornaguera C, Rani S.",
+          "journal": "",
+          "date": "2026-12-21",
+          "abstract": "The principal mechanisms of breast cancer drug resistance include genetic and epigenetic alterations, increased drug efflux and reduced drug uptake, activation of compensatory survival pathways, redox adaptation, enhanced DNA repair, apoptosis evasion, and cellular plasticity associated with epithelial-to-mesenchymal transition and breast cancer stem-cell states. These tumor-intrinsic mechanisms are reinforced by the tumor microenvironment, including hypoxia, cancer-associated fibroblasts, immune and inflammatory cells, extracellular-matrix remodeling, and extracellular vesicle-mediated intercellular communication. The same processes that protect tumor cells from therapy can also promote invasion, dissemination, pre-metastatic niche formation, dormancy, and metastatic colonization. Conversely, adaptation to distant-organ microenvironments can generate additional resistant phenotypes, establishing a bidirectional and self-reinforcing relationship between therapeutic resistance and metastatic progression. This review integrates current evidence on the molecular and cellular mechanisms connecting breast cancer drug resistance with metastasis and evaluates emerging strategies for disrupting this relationship. Particular attention is given to transporter-directed interventions, epigenetic and signaling-pathway inhibitors, biomolecule-based therapeutics, immunotherapy, extracellular vesicle-targeted approaches, and nanomedicine-based delivery systems. Durable disease control will likely require mechanism-informed combinations guided by longitudinal molecular profiling, liquid biopsy, single-cell and spatial multi-omics, and functional patient-derived models. Targeting both resistant tumor-cell states and their microenvironmental dependencies may constrain the evolutionary routes leading to recurrence and metastatic disease.",
+          "url": "https://europepmc.org/article/MED/43224522",
+          "doi": "10.1186/s40164-026-00872-3",
+          "pmid": "43224522",
+          "pmcid": "PMC13891058",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13891058?pdf=render",
+          "full_text_url": "https://doi.org/10.1186/s40164-026-00872-3",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
         },
         {
           "title": "The TaBBM-TaWRKY41 module affects starch synthesis and grain quality by regulating embryo and endosperm development in wheat",
@@ -45477,6 +45520,28 @@
           "tier": 0
         },
         {
+          "title": "From ulcerative colitis to colorectal cancer: the brain-gut-microbiota axis as a driver of inflammation-to-cancer transition",
+          "authors": "Gao H, Yu M, Li N, Wu S, Ma L, Wang Q, Zhou L, Yang L.",
+          "journal": "",
+          "date": "2026-12-24",
+          "abstract": "",
+          "url": "",
+          "doi": "",
+          "pmid": "",
+          "pmcid": "PMC13897552",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "",
+          "full_text_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13897552/?tool=EBI",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "id": "10.3389/fpls.2026.2014485",
           "title": "Structural pangenomics of the African and Asian rice starchome reveals lineage-differential divergence at starch degradation and debranching enzyme loci",
           "authors": [
@@ -45527,6 +45592,49 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Unraveling the potential of short and long read sequencing for human genome profiling.",
+          "authors": "Leduc A, Bachr A, Sandron F, Delépine M, Delafoy D, Fund C, Daviaud C, Meslage S, Turon V, Bacq-Daian D, Rousseau F, Olaso R, Deleuze JF, Gerber Z, Meyer V.",
+          "journal": "",
+          "date": "2026-12-22",
+          "abstract": "Short read sequencing technologies have dominated the field of human whole genome sequencing in the past years in terms of cost, throughput, and accuracy. However, thanks to recent technological evolution, long read approaches have become increasingly competitive and complementary to short reads. With the gap in the cost per genome closing slowly between both approaches, long reads might replace short read sequencing in future research and clinical applications. Still, comprehensive evaluation is necessary to conclude on the performance and general advantages of each technology. In this study, we compared the latest chemistries of major suppliers of short and long read technologies: Illumina short reads, Illumina Complete Long Reads (ICLR), Pacific Biosciences HiFi reads (PacBio), and Oxford Nanopore Technologies long reads (ONT). Using the HG002 human reference sample and established bioinformatics guidelines, we assessed their variant calling performance against the latest available truth sets at different levels of coverage. For single nucleotide variant detection, all technologies were equivalent. Despite the latest improvements in chemistry, indel calling with ONT continues to lag in accuracy behind other technologies. In the context of this study, long reads delivered a clear advantage in structural variant detection with higher F1 scores, substantially surpassing short reads. The hybrid ICLR approach achieved intermediate performance, narrowing the gap between short and long read sequencing. Furthermore, long reads enhanced haplotype-phasing resolution, enabling the phasing of over 80% of the genome. These findings highlight the specific strengths and limitations of recent sequencing technologies, aiding the decision-making in future research projects, technological platforms development, and clinical applications.",
+          "url": "https://europepmc.org/article/MED/43227385",
+          "doi": "10.1371/journal.pone.0363564",
+          "pmid": "43227385",
+          "pmcid": "PMC13895777",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13895777?pdf=render",
+          "full_text_url": "https://doi.org/10.1371/journal.pone.0363564",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Evolutionary diversification and stress-responsive expression dynamics of the WRKY transcription factor family in Barnyard Grass (&lt;i&gt;Echinochloa crus-galli&lt;/i&gt;).",
+          "authors": "Alsubaie B.",
+          "journal": "",
+          "date": "2026-12-21",
+          "abstract": "Barnyard Grass (<i>Echinochloa crus-galli</i>) is a highly competitive weed worldwide, highly tolerant species to various abiotic stresses, making it a good model species to study stress-responsive regulatory mechanisms. Although, WRKY transcription factors (TFs) play a crucial role in plant response to stress, their evolutionary diversification and functional characteristics in <i>E. crus-galli</i> are still poorly understood. Here, we conducted a comprehensive genome-wide identification, evolution analysis, and transcriptome-based expression analysis of WRKY TFs. 86 EcWRKYs were found, out of which 82 were assigned to the chromosomes and 4 to the scaffolds that are not anchored. Whole-genome duplication and polyploidization were suggested to be the main factors driving the expansion of EcWRKY family, based on comparative genomic analysis. The structure of the genes, the conserved motif, and phylogenetic analysis delineated different evolutionary groups and identified an intronless subfamily of WRKY genes, which might speed up the transcription response to environmental stress. Transcriptome profiling showed that gene expression is very dynamic in response to cold, drought, and salinity, with some of the EcWRKY genes being rapidly and/or persistently induced in response to different stresses and durations. Specifically, EcWRKY16 was found to be continuously upregulated in response to chronic drought and salinity, while EcWRKY22 quickly responded to drought stress and EcWRKY13 had dynamic expression under cold stress. Together, these results shed new light on the evolution and stress-responsive regulation of the EcWRKY gene family and offer a valuable genomic resource in order to understand mechanisms of abiotic stress adaptation, as well as for future crop breeding and improvement efforts through molecular breeding approaches.",
+          "url": "https://europepmc.org/article/MED/43222643",
+          "doi": "10.1080/15592324.2026.2772170",
+          "pmid": "43222643",
+          "pmcid": "PMC13898550",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13898550?pdf=render",
+          "full_text_url": "https://doi.org/10.1080/15592324.2026.2772170",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
           "tier": 0
         },
         {
@@ -45603,6 +45711,28 @@
           "track": "C",
           "cited_by_count": 0,
           "oa_status": "green",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Single-stranded and noncanonical DNA formation in human and other ape cells with telomere-to-telomere genomes.",
+          "authors": "Sieg JP, Zeng H, Pálová H, Smeds L, Mohanty SK, Lahnsteiner A, Chiaromonte F, Makova KD.",
+          "journal": "",
+          "date": "2026-12-18",
+          "abstract": "Noncanonical (non-B) DNA secondary structures, such as G-quadruplexes, Z-DNA, cruciforms, and triplex DNA, are mutation hotspots and genome regulators that contribute to evolution and disease. Yet they remain undercharacterized in live cells. Here, we exploited the fact that many non-B DNA structures form single-stranded DNA (ssDNA). Using permanganate/S1 footprinting across 15 cell lines, we generated and analyzed ssDNA profiles for human and six nonhuman ape telomere-to-telomere (T2T) genomes. Our analyses revealed three major findings. First, Hidden Markov Models applied to our multispecies ssDNA data demonstrated that approximately 11% of ape genomes exist in a state with a high ssDNA level that is conserved across species. These conserved ssDNA loci correspond to genomic domains with specific functions-e.g., replication, transcription, and recombination-each enriched in distinct non-B DNA types. This finding implicates non-B DNA conformations in the regulation of these fundamental genomic processes. Second, in human embryonic and cancer cells, ssDNA was decreased at promoters and enhancers but increased at transposable elements, indicating altered structural regulation during development and cancer. Third, elevated ssDNA levels were found at satellite arrays (ribosomal DNA, centromeres, HSat3, and multiple species-specific satellites), which vary widely among species and were unresolved prior to T2T assemblies. ssDNA was enriched at many satellite arrays, and we confirmed non-B DNA formation using orthogonal biophysical methods for select arrays. Thus, non-B DNA can contribute to satellite expansion and function. Taken together, our ssDNA analyses across ape T2T genomes uncovered conserved and species-specific DNA structural dynamics central to genome regulation.",
+          "url": "https://europepmc.org/article/MED/43210953",
+          "doi": "10.1073/pnas.2602665123",
+          "pmid": "43210953",
+          "pmcid": "PMC13896801",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13896801?pdf=render",
+          "full_text_url": "https://doi.org/10.1073/pnas.2602665123",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -46087,7 +46217,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S156208185"
         },
         {
           "title": "Paeonia giga-genome evolution and functional diversification of ARF5-FAD2 module in seed polyunsaturated fatty acid biosynthesis.",
@@ -46563,7 +46694,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 1
+          "tier": 1,
+          "openalex_source_id": "S137905309"
         },
         {
           "title": "Assembly of a high-quality reference genome for the rat tapeworm Hymenolepis diminuta.",
@@ -47694,7 +47826,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 1
+          "tier": 1,
+          "openalex_source_id": "S137905309"
         },
         {
           "title": "Centromere divergence and allopolyploidy reshape carnivorous sundew genomes",
@@ -49919,7 +50052,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 1
+          "tier": 1,
+          "openalex_source_id": "S137905309"
         },
         {
           "id": "10.3390/agronomy16202064",
@@ -93387,6 +93521,28 @@
           "tier": 0
         },
         {
+          "title": "Rock diversity drives river network reorganization with implications for biotic diversification in continent interiors.",
+          "authors": "Val P, Peifer D, Ribas CC.",
+          "journal": "",
+          "date": "2026-12-18",
+          "abstract": "River captures and drainage divide migration are dynamic processes of river basin reorganization widely observed in tectonically quiescent continental interiors. Because the frequency and magnitude of river-capture events may influence hydrographic connectivity through time, they have important implications for landscape evolution and continental biogeography. Despite these broad implications, a mechanism capable of sustaining repeated drainage reorganization in tectonically quiescent settings has remained elusive. Using numerical models, we show that the exhumation of resistant rocks can trigger widespread drainage divide motion and precondition landscapes to river capture, including in areas far upstream of the lithologic contrast. This modeled mechanism suggests that recurrent drainage reorganizations can be sustained under persistent lithologic and/or effective-erodibility contrasts. Selected landscapes in South and North America display topographic patterns and model-derived relationships consistent with these predictions. Together, the results reveal how lithologic heterogeneity can sustain recurrent river network reorganization through geologic time and provide spatial and temporal predictions for testing its contribution to continental biogeography.",
+          "url": "https://europepmc.org/article/MED/43210951",
+          "doi": "10.1073/pnas.2610617123",
+          "pmid": "43210951",
+          "pmcid": "PMC13896703",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13896703?pdf=render",
+          "full_text_url": "https://doi.org/10.1073/pnas.2610617123",
+          "source": "europepmc",
+          "track": "D",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Taxonomy, phylogeny and ecology of Lithocarpus jingyunii (Fagaceae), a new species restricted to the Yuanjiang dry-hot valley, southwestern China",
           "authors": "Wang Q, Li S, Yang F, Wang H, Wang H.",
           "journal": "",
@@ -114286,12 +114442,12 @@
     }
   },
   "stats": {
-    "total_count": 4301,
-    "new_this_week": 38,
+    "total_count": 4308,
+    "new_this_week": 39,
     "weekly_trend": [
       {
         "week": "2026-W46",
-        "count": 47
+        "count": 41
       },
       {
         "week": "2026-W47",
@@ -114303,11 +114459,11 @@
       },
       {
         "week": "2026-W49",
-        "count": 46
+        "count": 44
       },
       {
         "week": "2026-W50",
-        "count": 40
+        "count": 41
       },
       {
         "week": "2026-W51",
@@ -114318,7 +114474,7 @@
       "1": 588,
       "2": 0,
       "3": 0,
-      "0": 3713
+      "0": 3720
     }
   }
 }
