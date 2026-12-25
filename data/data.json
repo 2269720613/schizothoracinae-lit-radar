@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:26:29Z",
+  "generated_at": "2026-12-25T13:14:32Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -47199,7 +47199,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S2607323502"
         },
         {
           "title": "Chromosome-level reference genome assembly of the ascidian Halocynthia roretzi based on linkage mapping and HiFi long reads",
@@ -48624,7 +48625,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S12146737"
         },
         {
           "title": "ogMapper improves speed and memory for short-sequencing read mapping using a novel guided sparse genome index",
@@ -48909,7 +48911,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 0
+          "tier": 0,
+          "openalex_source_id": "S67862205"
         },
         {
           "id": "10.1093/genetics/iyag311",
@@ -49717,7 +49720,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 1
+          "tier": 1,
+          "openalex_source_id": "S43092948"
         },
         {
           "title": "The fluorescence patterns of antinuclear antibodies: morphological characteristics, immunological correlations and clinical significance",
@@ -51560,7 +51564,8 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
-          "tier": 1
+          "tier": 1,
+          "openalex_source_id": "S110447773"
         },
         {
           "title": "Oxidative DNA damage drives centromere fragility and chromosome instability",
@@ -58057,6 +58062,31 @@
           "tier": 1
         },
         {
+          "title": "Chromosome-level genome assembly and annotation of potato grouper (Epinephelus tukula)",
+          "authors": "Lei-Lei Zeng, Qichuang Wei, Tong Wang, Yingjie Li, Zi-Ning Meng et al.",
+          "journal": "Scientific Data",
+          "date": "2026-05-12",
+          "abstract": "Potato grouper (Epinephelus tukula) is an economically important aquaculture species exhibiting rapid growth performance. Chromosome-level genome of potato grouper has been reported, however, the genome has a large proportion of scaffolds that were not anchored onto chromosomes. Here, we assembled an improved high-quality chromosome-level genome of potato grouper using PacBio HiFi sequencing and Hi-C technology in the present study. The total genome assembly was 1.108 Gb with a contig N50 of 41.91 Mb and a scaffold N50 of 46.58 Mb. Approximately 99.53% of the assembly was anchored onto 24 chromosomes. The completeness of the assembly was estimated to be 98.1% based on BUSCO. A total of 25,028 protein-coding genes were predicted, 98.77% (24,719) of which were functionally annotated. This high-quality reference genome of the potato grouper provides a valuable resource for genetic breeding, population genomics, and exploration of functional genes for important traits.",
+          "url": "https://www.semanticscholar.org/paper/e40322bf8c643adbdf99d139440bbfcc6ad6b8a5",
+          "doi": "10.1038/s41597-026-07417-7",
+          "pmid": "42120424",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://www.nature.com/articles/s41597-026-07417-7_reference.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "C",
+          "cited_by_count": 3,
+          "tldr": "This high-quality reference genome of the potato grouper provides a valuable resource for genetic breeding, population genomics, and exploration of functional genes for important traits.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "id": "10.1016/j.xplc.2026.101836",
           "title": "Telomere-to-telomere genome assembly and a mutant library empower functional genomics and genetic improvement in Cucurbita moschata.",
           "authors": [
@@ -61387,6 +61417,30 @@
           "tldr": "Long-read sequencing is leveraged to generate a telomere-to-telomere (T2T) assembly for the C. nigoni and C. briggsae genomes and reveals that obligatory outcrossing may play a major role in the maintenance of satellite DNA arrays.",
           "oa_status": "green",
           "oa_pdf_source": "repository",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "The genome assembly of Sphaerospora molnari provides novel insights into the rapid evolution and diversification of unique lineage-specific gene groups in myxozoan parasites",
+          "authors": "A. Kosakyan, M. Wiśniewska, E. Riera-Ferrer, G. alama-Bermejo, I. Fiala et al.",
+          "journal": "bioRxiv",
+          "date": "2026-02-13",
+          "abstract": "Background Myxozoans are ancient cnidarian parasites with highly derived genomes characterized by an extremely accelerated rate of nucleotide substitution, abundant orphan and lineage-specific genes without further characterization. Genome data are limited to two out of the four main evolutionary lineages, assemblies are highly fragmented and often show significant levels of host contamination. Results We present a near chromosome-scale myxozoan genome, based on Oxford Nanopore-reads of Sphaerospora molnari, a member of the previously uncharacterized group of blood-feeding myxozoans, thereby addressing a key gap in the subphylum’s phylogeny. The haploid genome assembly spans 40.17 Mb in 40 contigs, harbors 14,957 genes and shows the smallest mitogenome of myxozoans (14,015 bp). Gene gain/gene loss analyses showed that myxozoans have small ancestral gene repertoires and show highly lineage-specific genome compositions. Using comparative analyses focusing on identifying unique but diversified gene compartments in S. molnari, we discovered taxonomically restricted protist genes related to red blood cell attachment (Plasmodium ETRAMPs) and surface protein variation (Plasmodium variant surface antigen families RIFIN and STEVOR, as well as Metamonada variant-specific surface proteins, VSPs), raising questions about their origins and evolution. A genomic trait shared between several myxozoans is the significant expansion of DNA transposable elements belonging to the mutator-like elements (MULEs), and while the simple copy-paste mechanism of these transposases may suggest frequent uncontrolled mutation, we demonstrate domestication of MULEs into transcription factors. Analyses of the gene fragments of chimeric MULEs (pack-MULES) of S. molnari show that these coincide with highly diversified gene groups in this lineage, including alien genes, suggesting MULEs as a driving force for gene evolution in myxozoans. Conclusions Parasitic lifestyle shifts drive exceptionally rapid genome evolution in myxozoans, primarily through nonadaptive mutation and gene transfer via MULEs, with adaptive refinement through MULE domestication and selection. In S. molnari, these processes underpin unique erythrocyte exploitation and immune evasion strategies essential for survival in the hosts’ bloodstream.",
+          "url": "https://www.semanticscholar.org/paper/b2b745c9c5023f45f680886b7adf83b56ec1cca2",
+          "doi": "10.64898/2026.02.11.705288",
+          "pmid": "",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "C",
+          "cited_by_count": 2,
+          "tldr": "A near chromosome-scale myxozoan genome is presented, based on Oxford Nanopore-reads of Sphaerospora molnari, a member of the previously uncharacterized group of blood-feeding myxozoans, thereby addressing a key gap in the subphylum’s phylogeny.",
+          "oa_status": "green",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -114443,15 +114497,15 @@
   },
   "stats": {
     "total_count": 4308,
-    "new_this_week": 39,
+    "new_this_week": 33,
     "weekly_trend": [
       {
         "week": "2026-W46",
-        "count": 41
+        "count": 38
       },
       {
         "week": "2026-W47",
-        "count": 36
+        "count": 38
       },
       {
         "week": "2026-W48",
@@ -114459,15 +114513,15 @@
       },
       {
         "week": "2026-W49",
-        "count": 44
+        "count": 46
       },
       {
         "week": "2026-W50",
-        "count": 41
+        "count": 39
       },
       {
         "week": "2026-W51",
-        "count": 27
+        "count": 22
       }
     ],
     "tier_counts": {
