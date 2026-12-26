@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:14:32Z",
+  "generated_at": "2026-12-26T12:36:23Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -10,6 +10,29 @@
         "Schizopygopsis"
       ],
       "papers": [
+        {
+          "id": "https://openalex.org/W7254740245",
+          "title": "Comparative Karyotype Analysis and Chromosomal Diversity of Eight Cyprinid Fish Species from the Kashmir Himalaya",
+          "authors": [
+            "Farooq Ahmad Ganai",
+            "H. K. Sidhu",
+            "Avinash Kumar Bhatia"
+          ],
+          "journal": "FishTaxa - Journal of Fish Taxonomy",
+          "date": "2026-12-24",
+          "doi": "",
+          "url": "https://openalex.org/W7254740245",
+          "abstract": "Comparative cytogenetic investigations provide valuable information on chromosome diversity and karyotype differentiation in freshwater fishes. The present study examined the chromosome complements and karyotype organization of eight cyprinid fish species from the Kashmir Himalaya: Schizothorax niger, S. esocinus, S. labiatus, S. plagiostomus, S. curvifrons, Carassius carassius, Crossocheilus diplocheilus, and Pethia conchonius. Mitotic chromosomes were prepared from kidney tissues using conventional cytogenetic techniques, followed by Giemsa staining and chromosome morphometric analysis. The recorded diploid chromosome numbers were 2n = 98 in S. niger, S. esocinus, and S. labiatus; 2n = 96 in S. plagiostomus; 2n = 94 in S. curvifrons; 2n = 100 in C. carassius; and 2n = 50 in C. diplocheilus and P. conchonius. Differences were observed in the reported proportions of metacentric, submetacentric, subtelocentric, and telocentric chromosomes. The karyotype asymmetry indices indicated variation in chromosome-length heterogeneity and centromere-position distribution among the examined species. These findings suggest interspecific diversity in chromosome organization within the investigated cyprinid assemblage. The study provides comparative cytogenetic information that may support future investigations of karyotype differentiation and freshwater fish biodiversity in the Kashmir Himalaya. Further molecular cytogenetic and genomic analyses are required to identify the evolutionary mechanisms underlying the observed chromosomal variation.",
+          "track": "A",
+          "source": "OpenAlex",
+          "openalex_source_id": "S5407055391",
+          "source_type": "journal",
+          "source_is_core": false,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
         {
           "title": "The relationship between Neoechinorhynchus rutili and body size of Capoeta barroisi from Menzelet Dam Lake (Kahramanmaras, Türkiye)",
           "authors": "Özcan M, İspir Ü.",
@@ -11230,6 +11253,28 @@
           "cited_by_count": 0,
           "journal_h_index": null,
           "journal_citedness": null,
+          "tier": 0
+        },
+        {
+          "title": "GBS-derived SNPs reveal three genetic groups and excess heterozygosity within potato germplasm (Solanum tuberosum L. Andigenum Group) in the Amazonas region, northern Peru.",
+          "authors": "Perez J, Franco Garcia AA, Del Rio AH, Calderon MS, Bustamante DE.",
+          "journal": "",
+          "date": "2026-12-23",
+          "abstract": "Genetic diversity in Andean potato cultivars is among the highest worldwide, yet variation in cultivated potatoes from northern Peruvian regions such as Amazonas remains poorly characterized. This study characterized 96 potato accessions of Solanum tuberosum L. Andigenum Group from Amazonas using genotyping-by-sequencing-derived SNPs and a tetraploid-aware analytical framework. A final matrix of 4,454 high-quality biallelic SNPs was used to assess genetic diversity, population structure, differentiation, spatial patterns, and representative genomic subsets. Observed heterozygosity exceeded expected heterozygosity (Ho = 0.322, He = 0.164, PIC = 0.144, and FIS = -0.032). Bayesian clustering supported three genetic groups (K = 3) together with 24 admixed accessions, a pattern corroborated by PCA, DAPC, and Neighbor-Joining analyses. AMOVA attributed 8.34% of molecular variation to differences among clusters and 97.98% to within-sample variation; the among-samples-within-clusters component was negative (-6.32%). Spatial analyses showed that genetic groups were not strictly separated by geography, consistent with shared ancestry and historical movement of seed tubers among localities. Genomic prioritization identified 19 Amazonas Unique Forms (AUF), representing the major ancestry components and achieving 99.8% allelic retention relative to the full collection. These findings provide a genomic baseline for conservation, germplasm curation, and further characterization of underrepresented potato germplasm from northern Peru.",
+          "url": "https://europepmc.org/article/MED/43233064",
+          "doi": "10.1371/journal.pone.0364323",
+          "pmid": "43233064",
+          "pmcid": "PMC13899085",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13899085?pdf=render",
+          "full_text_url": "https://doi.org/10.1371/journal.pone.0364323",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
           "tier": 0
         },
         {
@@ -114496,39 +114541,39 @@
     }
   },
   "stats": {
-    "total_count": 4308,
-    "new_this_week": 33,
+    "total_count": 4310,
+    "new_this_week": 25,
     "weekly_trend": [
       {
         "week": "2026-W46",
-        "count": 38
+        "count": 41
       },
       {
         "week": "2026-W47",
-        "count": 38
+        "count": 34
       },
       {
         "week": "2026-W48",
-        "count": 70
+        "count": 66
       },
       {
         "week": "2026-W49",
-        "count": 46
+        "count": 49
       },
       {
         "week": "2026-W50",
-        "count": 39
+        "count": 40
       },
       {
         "week": "2026-W51",
-        "count": 22
+        "count": 14
       }
     ],
     "tier_counts": {
       "1": 588,
       "2": 0,
       "3": 0,
-      "0": 3720
+      "0": 3722
     }
   }
 }
