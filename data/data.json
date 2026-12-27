@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:36:23Z",
+  "generated_at": "2026-12-27T12:48:14Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -48312,6 +48312,30 @@
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "ATR promotes genome instability via CENP-A eviction from centromeres after prolonged exposure to genotoxic stress",
+          "authors": "Denis Ostapenko, Hang Li, Isabelle Trier, Ross Shamby, Yan-Hua Wang et al.",
+          "journal": "Nature Communications",
+          "date": "2026-11-11",
+          "abstract": "DNA damage in interphase leads to genome instability in part by promoting missegregation of chromosomes lacking centromeres. Yet the complete molecular mechanisms linking DNA damage to centromere dysfunction remain incompletely understood. Here, we show that prolonged exposure to genotoxic stress induces eviction of the histone H3 variant CENP-A. Displaced CENP-A relocalizes to nucleoli. This process depends on the DNA damage response kinase ATR and occurs in both human and mouse cells. We show that ATR promotes CENP-A eviction by promoting the nuclear localization of the AAA+ ATPase VCP through phosphorylation of Ser784, thereby destabilizing CENP-A-containing nucleosomes. Moreover, CENP-A localization to nucleoli relies on the nucleolar protein NPM1 and the canonical CENP-A chaperone HJURP, but not the H3 histone chaperones DAXX or ATRX. Importantly, ATR-dependent CENP-A eviction persists after cell-cycle re-entry and correlates with the emergence of CENP-A-deficient chromosomes, thereby linking DNA damage directly to segregation defects. Our findings identify a role for ATR in regulating centromere identity under stress and describe a mechanistic pathway that contributes to genome instability. Interphase DNA damage can lead to genome instability by promoting missegregation of chromosomes lacking centromeres. Here the authors show that DNA damage activates ATR and driving VCP-dependent eviction of CENP-A from centromeres to nucleoli. CENP-A loss causes increased chromosomes missegregation, linking DNA damage to centromere dysfunction.",
+          "url": "https://www.semanticscholar.org/paper/b509604e57c1311316d28c3570c810e51cfc6260",
+          "doi": "10.1038/s41467-026-79517-2",
+          "pmid": "43228740",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "https://www.nature.com/articles/s41467-026-79517-2_reference.pdf",
+          "full_text_url": "",
+          "source": "semanticscholar",
+          "track": "C",
+          "cited_by_count": 1,
+          "tldr": "A role for ATR is identified in regulating centromere identity under stress and a mechanistic pathway that contributes to genome instability is described that activates ATR and driving VCP-dependent eviction of CENP-A from centromeres to nucleoli.",
+          "oa_status": "gold",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
           "tier": 0
         },
         {
@@ -114541,39 +114565,39 @@
     }
   },
   "stats": {
-    "total_count": 4310,
-    "new_this_week": 25,
+    "total_count": 4311,
+    "new_this_week": 24,
     "weekly_trend": [
       {
         "week": "2026-W46",
-        "count": 41
+        "count": 42
       },
       {
         "week": "2026-W47",
-        "count": 34
+        "count": 31
       },
       {
         "week": "2026-W48",
-        "count": 66
+        "count": 65
       },
       {
         "week": "2026-W49",
-        "count": 49
+        "count": 52
       },
       {
         "week": "2026-W50",
-        "count": 40
+        "count": 38
       },
       {
         "week": "2026-W51",
-        "count": 14
+        "count": 13
       }
     ],
     "tier_counts": {
       "1": 588,
       "2": 0,
       "3": 0,
-      "0": 3722
+      "0": 3723
     }
   }
 }
