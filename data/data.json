@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:00:03Z",
+  "generated_at": "2027-01-01T14:39:13Z",
   "tracks": {
     "A": {
       "label": "裂腹鱼亚科物种精确检索",
@@ -11409,6 +11409,50 @@
           "in_pmc": true,
           "pdf_url": "https://europepmc.org/articles/PMC13862805?pdf=render",
           "full_text_url": "https://doi.org/10.1111/1755-0998.70247",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Reduction of steroidal glycoalkaloid accumulation by Cas9 endonuclease-mediated mutagenesis of the GAME9 and MYC4-like genes in potato",
+          "authors": "Egorova A, Kostina N, Kotsuba V, Shalnova V, Dubovskiy I, Hertig C, Hoffie I, Hiekel S, Kumlehn J, Kochetov A, Gerasimova S.",
+          "journal": "",
+          "date": "2027-01-01",
+          "abstract": "",
+          "url": "",
+          "doi": "",
+          "pmid": "",
+          "pmcid": "PMC13928225",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "",
+          "full_text_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13928225/?tool=EBI",
+          "source": "europepmc",
+          "track": "B",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Genetic diversity within and between polyploid sugarcane (Saccharum spp.) full-sib families obtained via caryopsis using microsatellite markers and multicategory model.",
+          "authors": "da Mata Borsuk LG, Zeni Neto H, Bialetzki Cristiano V, Pires da Silva Machado MF, Aparecida Mangolin C, Martins Montini L, Cristina da Silva J, Frederico Dos Santos R.",
+          "journal": "",
+          "date": "2026-12-31",
+          "abstract": "Genetic diversity analyses are essential for sugarcane (Saccharum spp.) breeding programs. Crossbreeding, based on genetic distances between parental plants, is a tool used to increase genetic variability and enhance plant selection. However, quantifying variation in highly polyploid species remains a challenge. The present study aimed to evaluate the diversity within and between 12 full-sib families of sugarcane derived from caryopses, analyzing 120 individual seedlings grown in an augmented block design. Genotyping was performed with 16 microsatellite loci, five genomic SSRs and 11 genic SSRs derived from expressed sequence tags SSR (EST-SSR) loci. To accurately account for polyploidy, similarity calculations were performed using a multicategorical scoring approach alongside Bruvo's distances among individuals and RST distances among the full-sib families. Analysis of molecular variance (AMOVA) indicated that most of the genetic variability was within full-sib families (72%), with only 28% found between them. This high level of within full-sib families variation demonstrates that a substantial amount of genetic diversity is present within each cross. The highest genetic similarity was observed between full-sib Families E (RB986952 × RB986960) and I (RB036122 × RB03611), whereas the lowest genetic similarity was observed between K (RB97319 × RB966928) and D (RB106802 × RB855036). Although the evaluated full-sib families shared high genetic similarity, the high genetic variation within these crosses suggest substantial genetic variability for breeding, indicating that the genetic basis of sugarcane can be better explored using the high variability that already exists in the selection of desirable morpho-agronomic characteristics within the full-sib families. Furthermore, this study highlights the importance of using appropriate distances for diversity studies with codominant markers, such as microsatellites, in polyploid species.",
+          "url": "https://europepmc.org/article/MED/43262526",
+          "doi": "10.1371/journal.pone.0365143",
+          "pmid": "43262526",
+          "pmcid": "PMC13932296",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13932296?pdf=render",
+          "full_text_url": "https://doi.org/10.1371/journal.pone.0365143",
           "source": "europepmc",
           "track": "B",
           "cited_by_count": 0,
@@ -45777,6 +45821,78 @@
           "tier": 0
         },
         {
+          "title": "RNA Splicing Remodels the Senescent Human Endothelial Cell Transcriptome.",
+          "authors": "Banskota N, Donega S, Neri F, Rossi M, Tsitsipatis D, Piao Y, Desprez PY, Candia J, Gorospe M, De S, Schilling B, Campisi J, Ferrucci L.",
+          "journal": "",
+          "date": "2027-01-01",
+          "abstract": "Senescent cells are characterized by persistent cell cycle arrest and a senescence-associated secretory phenotype (SASP). While senescence-associated transcriptomic changes are well documented, the contribution of alternative RNA splicing to this process has not been systematically studied. Here, we devised a hybrid RNA-sequencing strategy combining short-read (Illumina) and long-read (Nanopore and PacBio) sequencing to comprehensively characterize splice isoforms in ionizing radiation (IR)-induced senescence of human endothelial cells. We found widespread remodeling of spliced RNAs during senescence, including thousands of alternatively abundant mRNA isoforms. Importantly, the identified splicing changes were not random but preferentially involved mRNAs encoding proteins implicated in pathways central to IR-triggered senescence. Isoform switching that reinforced senescence-associated growth arrest was exemplified by CDKN2A, which displayed preferential splicing toward the isoform encoding p16, a potent growth inhibitor. Splicing alterations were also documented for genes encoding proteins that reshape chromatin and the cytoskeleton, as well as those associated with the endoplasmic reticulum, Golgi, and lysosomal compartments, consistent with the increased secretory demands of the SASP. Splicing changes also affected mitochondrial quality-control proteins and inflammatory signaling pathways, strengthening links between splicing, mitochondrial stress, and persistent SASP activation. We propose that alternative splicing during IR-triggered senescence represents a key regulatory layer that helps establish and maintain growth arrest, reorganizes cellular architecture, and enhances secretory capacity, thereby actively supporting the senescent phenotype.",
+          "url": "https://europepmc.org/article/MED/43259001",
+          "doi": "10.1111/acel.70829",
+          "pmid": "43259001",
+          "pmcid": "PMC13927168",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13927168?pdf=render",
+          "full_text_url": "https://doi.org/10.1111/acel.70829",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.1515/cclm-2026-1682",
+          "title": "Artificial intelligence-suggested HEp-2 IIF interpretation with human review: implications for autoantibody prediction and potential testing strategies",
+          "authors": [
+            "Jiracha Jittapranerat",
+            "Caroline Bijnens",
+            "Wim H M Vroemen",
+            "Jan G.M.C. Damoiseaux",
+            "William P. T. M. van Doorn"
+          ],
+          "journal": "Clinical Chemistry and Laboratory Medicine (CCLM)",
+          "date": "2027-01-01",
+          "doi": "10.1515/cclm-2026-1682",
+          "url": "https://openalex.org/W7255393280",
+          "abstract": "OBJECTIVES: Although artificial intelligence (AI)-based HEp-2 indirect immunofluorescence (IIF) classifiers are increasingly adopted in clinical practice, their value beyond pattern recognition remains unclear. This study aimed to assess human review of AI-suggested HEp-2 IIF interpretations, evaluate agreement with autoantibody reactivity and pattern-specific associations, and explore AI-guided strategies for downstream autoantibody testing. METHODS: This retrospective observational study analyzed single-center laboratory data collected between May 2025 and May 2026. A HEp-2 IIF dataset containing AI-suggested and human-reviewed interpretations was linked with autoantibody data. Human-AI concordance, agreement of AI-suggested and human-reviewed interpretations with autoantibody reactivity, pattern-autoantibody associations, discriminative performance of AI confidence scores, and potential downstream testing strategies were evaluated. RESULTS: Overall concordance between AI-suggested and human-reviewed positive patterns was 60.7 %. AI-suggested interpretations showed positive percentage agreement (PPA) of 80.9 % and negative percentage agreement (NPA) of 56.8 % with autoantibody reactivity. Human review yielded lower PPA (73.3 %) but higher NPA (70.5 %). Strong pattern-autoantibody associations were observed for dense fine speckled: anti-DFS70; centromere: anti-CENP-A and anti-CENP-B; and discrete nuclear dots: anti-Sp100 and anti-PML. An AI dense fine speckled confidence score ≥85 % was observed in 46.4 % of AI-suggested dense fine speckled cases, with a 100 % yield for anti-DFS70 reactivity and 96.2 % mono-specificity. CONCLUSIONS: Human review resulted in higher NPA but lower PPA compared with AI-suggested interpretations. AI-suggested patterns showed key autoantibody associations, and confidence scores may guide targeted anti-DFS70 testing. These findings highlight the potential value of AI-based HEp-2 IIF classifiers beyond pattern recognition.",
+          "track": "C",
+          "source": "OpenAlex",
+          "openalex_source_id": "S124948411",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "Artificial intelligence-suggested HEp-2 IIF interpretation with human review: implications for autoantibody prediction and potential testing strategies.",
+          "authors": "Jittapranerat J, Bijnens C, Vroemen WHM, Damoiseaux JGMC, van Doorn WPTM.",
+          "journal": "",
+          "date": "2027-01-01",
+          "abstract": "<h4>Objectives</h4>Although artificial intelligence (AI)-based HEp-2 indirect immunofluorescence (IIF) classifiers are increasingly adopted in clinical practice, their value beyond pattern recognition remains unclear. This study aimed to assess human review of AI-suggested HEp-2 IIF interpretations, evaluate agreement with autoantibody reactivity and pattern-specific associations, and explore AI-guided strategies for downstream autoantibody testing.<h4>Methods</h4>This retrospective observational study analyzed single-center laboratory data collected between May 2025 and May 2026. A HEp-2 IIF dataset containing AI-suggested and human-reviewed interpretations was linked with autoantibody data. Human-AI concordance, agreement of AI-suggested and human-reviewed interpretations with autoantibody reactivity, pattern-autoantibody associations, discriminative performance of AI confidence scores, and potential downstream testing strategies were evaluated.<h4>Results</h4>Overall concordance between AI-suggested and human-reviewed positive patterns was 60.7 %. AI-suggested interpretations showed positive percentage agreement (PPA) of 80.9 % and negative percentage agreement (NPA) of 56.8 % with autoantibody reactivity. Human review yielded lower PPA (73.3 %) but higher NPA (70.5 %). Strong pattern-autoantibody associations were observed for dense fine speckled: anti-DFS70; centromere: anti-CENP-A and anti-CENP-B; and discrete nuclear dots: anti-Sp100 and anti-PML. An AI dense fine speckled confidence score ≥85 % was observed in 46.4 % of AI-suggested dense fine speckled cases, with a 100 % yield for anti-DFS70 reactivity and 96.2 % mono-specificity.<h4>Conclusions</h4>Human review resulted in higher NPA but lower PPA compared with AI-suggested interpretations. AI-suggested patterns showed key autoantibody associations, and confidence scores may guide targeted anti-DFS70 testing. These findings highlight the potential value of AI-based HEp-2 IIF classifiers beyond pattern recognition.",
+          "url": "https://europepmc.org/article/MED/43262082",
+          "doi": "10.1515/cclm-2026-1682",
+          "pmid": "43262082",
+          "pmcid": "",
+          "is_oa": true,
+          "in_pmc": false,
+          "pdf_url": "",
+          "full_text_url": "https://doi.org/10.1515/cclm-2026-1682",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "oa_status": "hybrid",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
           "title": "Comparative physiological, molecular, and microbiome responses of color and mirror carp to cold stress",
           "authors": "Aboraya M, Yang Z, Aboda N, Wang J, Tahir R, Wang C.",
           "journal": "",
@@ -45825,6 +45941,78 @@
           "abstract": "",
           "track": "C",
           "source": "PubMed",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.25125/ijoear-dec-2026-13",
+          "title": "An Update on Plant Meiosis: Vulnerability and Resilience to Environmental Cues",
+          "authors": [
+            "R. Bhavya",
+            "R. Poornima",
+            "H B Kiran Kumar"
+          ],
+          "journal": "International Journal of Environmental and Agriculture Research",
+          "date": "2026-12-31",
+          "doi": "10.25125/ijoear-dec-2026-13",
+          "url": "https://openalex.org/W7255395604",
+          "abstract": "Meiosis is a specialized reductive cell division required for sexual reproduction, genetic diversity, and genome stability in flowering plants. Unlike animals, angiosperms do not possess a segregated germline and specify meiocytes de novo from somatic tissues. To coordinate male and female gametogenesis, plants rely on intercellular communication, including small RNAs, hormonal signals, and tapetal support of male meiosis. While this developmental plasticity allows for adaptive flexibility, plant meiosis represents a key reproductive susceptibility under environmental perturbation—an \"Achilles' heel.\" This review integrates recent advances in the molecular machinery of plant meiosis—including chromosome axis assembly, synaptonemal complex dynamics, crossover interference, and relaxed meiotic cell-cycle checkpoints—alongside distinct trajectories of male and female meiosis and heterochiasmy. We examine how major abiotic stressors—heat, cold, drought, salinity, and heavy metals—impair double-strand break formation, homologous pairing and synapsis, centromere function, spindle assembly, and cytokinesis, highlighting the dual role of reactive oxygen species (ROS) in signalling and oxidative damage. We further discuss how stress-induced meiotic plasticity promotes aneuploidy and unreduced gamete formation through meiotic restitution, acting as a major driver of polyploidy and plant evolution. Finally, we consider translational applications, such as thermosensitive male sterility and synthetic apomixis, for safeguarding crop fertility and harnessing meiotic manipulation in plant breeding. Throughout, we distinguish evidence from male meiosis, which dominates the literature, from the sparser data on female meiosis, and we identify the principal knowledge gaps.",
+          "track": "C",
+          "source": "OpenAlex",
+          "openalex_source_id": "S4210229919",
+          "source_type": "journal",
+          "source_is_core": true,
+          "is_oa": true,
+          "oa_status": "gold",
+          "pdf_url": "https://ijoear.com/assets/articles_menuscripts/file/IJOEAR-DEC-2026-13.pdf",
+          "oa_pdf_source": "publisher",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "title": "HSV-1 Employs a Temporal Biphasic RAP80 Ubiquitination Switch to Coordinate Viral Replication and Antiviral Defense.",
+          "authors": "Wang J, Deng Y, Zhu D, Wang C, Chi Y, Qiao Z, Li Y, Zhou S, Liu F, Shi Y, Tian Y, Zeng W, Luo M, Zheng C, Xing D, Zheng X.",
+          "journal": "",
+          "date": "2026-12-31",
+          "abstract": "Herpes simplex virus type 1 (HSV‑1) dynamically manipulates host factors to orchestrate productive lytic infection. However, whether a single host protein can be switched between antiviral defense and proviral support across distinct infection stages remains an open question. Here we show that HSV-1 uses a temporal biphasic ubiquitination-deubiquitination circuit to rewire the DNA damage response protein RAP80. Early after infection, viral genomic DNA triggers liquid-liquid phase separation of RAP80, driving the assembly of antiviral nuclear condensates that sequester the viral genome and suppress viral transcription. The viral E3 ligase ICP0 mediates K63-linked ubiquitination of RAP80, dissolving these condensates and thereby relieving transcriptional repression. During mid-to-late infection, UL36USP-dependent deubiquitination restores RAP80 protein levels; the restored RAP80 limits centromeric R-loop accumulation and the subsequent cGAS-STING-triggered apoptosis, supporting efficient viral replication. Cell-penetrating peptides that disrupt ICP0-dependent RAP80 ubiquitination inhibit HSV-1 replication in vitro and in vivo. This study reveals a bidirectional ubiquitin switch that repurposes RAP80 from an antiviral restrictor into a proviral host factor, and highlights therapeutic opportunities for host-targeted anti-herpes interventions and combinatorial oncolytic HSV-1 treatment.",
+          "url": "https://europepmc.org/article/MED/43259471",
+          "doi": "10.1002/advs.79495",
+          "pmid": "43259471",
+          "pmcid": "PMC13930749",
+          "is_oa": true,
+          "in_pmc": true,
+          "pdf_url": "https://europepmc.org/articles/PMC13930749?pdf=render",
+          "full_text_url": "https://doi.org/10.1002/advs.79495",
+          "source": "europepmc",
+          "track": "C",
+          "cited_by_count": 0,
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": false,
+          "tier": 0
+        },
+        {
+          "id": "10.29409/mmaxcq08",
+          "title": "Premature Centromere Division: Cytogenetic Features, Candidate Molecular Mechanisms and Clinical Relevance",
+          "authors": [
+            "Asmaa Amer"
+          ],
+          "journal": "Iraqi Journal of Cancer and Medical Genetics",
+          "date": "2026-12-31",
+          "doi": "10.29409/mmaxcq08",
+          "url": "https://openalex.org/W7255374631",
+          "abstract": "Premature centromere division (PCD) is a rare cytogenetic abnormality characterized by the inappropriate separation or marked distancing of sister centromeres prior to the normal metaphase-anaphase transition. Although PCD has been described for decades, its biological significance and clinical utility remain incompletely defined. This narrative review summarizes current knowledge of the cytogenetic characteristics, age and sex related patterns, proposed molecular mechanisms and potential clinical relevance of PCD. Particular attention is given to the distinction between PCD and premature chromatid separation, as well as to the possible contributions of age-related cohesion loss, spindle assembly checkpoint dysfunction, separase dysregulation, and alterations in centromeric chromatin, including CENP-A maintenance. The review also considers studies that directly assessed PCD in selected clinical settings, including Alzheimer’s disease and recurrent pregnancy loss. Other studies addressing related PCS, aneuploidy, or chromosomal instability are considered indirect biological context rather than direct evidence of PCD. The available evidence is heterogeneous, diagnostic criteria are not standardized, and the clinical significance of PCD remains uncertain. At present, PCD should be regarded as a research cytogenetic finding rather than an established diagnostic or prognostic biomarker. Standardized scoring criteria, adequately powered clinical studies, and integration with molecular and genomic analyses are needed to determine its reproducibility and potential clinical value.",
+          "track": "C",
+          "source": "OpenAlex",
+          "openalex_source_id": "S4387287631",
+          "source_type": "journal",
+          "source_is_core": false,
+          "is_oa": true,
+          "oa_status": "gold",
           "journal_h_index": null,
           "journal_citedness": null,
           "is_fish": false,
@@ -105724,6 +105912,33 @@
           "tier": 0
         },
         {
+          "id": "10.53859/02352451_2026_40_10_57",
+          "title": "Pattern of inheritance and polymorphism of the AcR13V microsatellite locus in the Siberian sturgeon (Acipenser baerii)",
+          "authors": [
+            "Никипелова А. К.",
+            "Nikolay V. Bardukov",
+            "Vladislav Igorevich Nikipelov",
+            "M.E. Romazeva",
+            "Larisa P Ignatieva"
+          ],
+          "journal": "Achievements of Science and Technology in Agro-Industrial Complex",
+          "date": "2026-12-30",
+          "doi": "10.53859/02352451_2026_40_10_57",
+          "url": "https://openalex.org/W7255372836",
+          "abstract": "The study aimed to test whether inheritance of the microsatellite locus AcR13V in Siberian sturgeon (Acipenser baerii) conforms to a disomic model and to assess its polymorphism. The marker maps to chromosome 13 in the sterlet reference genome. Six experimental mating groups comprised 12 broodfish (five females and seven males) and 143 randomly sampled offspring. Eggs from one female were fertilized with mixed sperm from three or four males. Paternity within each group was assigned using eight microsatellite loci (An20, Agu38, Aru18, As043, Ls19, Ag49a, Agu37, and Agu41). Offspring genotype distributions at AcR13V were then tested against disomic expectations based on the assigned parental pairs. p values (observed significance levels) were estimated using the Monte Carlo method with 199,999 replicates. No significant departures were detected in any group (χ²=0.667–5.826; p=0.552–1.000). The comparison locus Agu38, which exhibited profiles containing up to four distinguishable alleles, showed no significant departures from tetrasomic expectations (χ²=13.600–53.640; p=0.153–0.841). Only one- and two-allele AcR13V profiles were recorded in 39 Russian sturgeons (Acipenser gueldenstaedtii). Across six additional markers in Siberian sturgeon (8–95 individuals per marker), profiles containing three or more alleles accounted for 9.5–100.0% of individuals. For two markers in Russian sturgeon, the corresponding proportions were 13.3% and 93.8% (15 and 16 individuals, respectively). Five AcR13V alleles were identified in a sample of 189 individuals from five fish farms. Observed heterozygosity (H O), expected heterozygosity (H E), and polymorphism information content (PIC) were 0.587±0.029, 0.684±0.011, and 0.630±0.012, respectively. PIC values ranged from 0.064 to 0.674 and exceeded 0.5 in two of the five farms. AcR13V exhibited disomic inheritance in the Siberian sturgeon crosses examined and can be considered a candidate for inclusion in a panel of disomic microsatellite markers.",
+          "track": "E",
+          "source": "OpenAlex",
+          "openalex_source_id": "S4210233339",
+          "source_type": "journal",
+          "source_is_core": false,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "journal_h_index": null,
+          "journal_citedness": null,
+          "is_fish": true,
+          "tier": 0
+        },
+        {
           "title": "A review of the isolation, culture, and application of probiotics in wild animals.",
           "authors": "Shi Y, Jiang Y, Mu H, Wang Z, Shao Y, Liu Y, Fan Y, Zhang Y, Zhang Y, Shang S, Wang J.",
           "journal": "",
@@ -115163,12 +115378,12 @@
     }
   },
   "stats": {
-    "total_count": 4335,
-    "new_this_week": 27,
+    "total_count": 4344,
+    "new_this_week": 33,
     "weekly_trend": [
       {
         "week": "2026-W47",
-        "count": 36
+        "count": 38
       },
       {
         "week": "2026-W48",
@@ -115176,26 +115391,26 @@
       },
       {
         "week": "2026-W49",
-        "count": 44
+        "count": 46
       },
       {
         "week": "2026-W50",
-        "count": 42
+        "count": 40
       },
       {
         "week": "2026-W51",
-        "count": 30
+        "count": 27
       },
       {
         "week": "2026-W52",
-        "count": 14
+        "count": 19
       }
     ],
     "tier_counts": {
       "1": 591,
       "2": 0,
       "3": 0,
-      "0": 3744
+      "0": 3753
     }
   }
 }
